@@ -171,3 +171,27 @@ class PrivacyExportOut(BaseModel):
     farmer_profile: dict
     consent_records: dict
     farms: List[dict]
+
+
+# --- Milestone 3: Weather & Geocoding Schemas ---
+
+from app.schemas.weather import (
+    ActiveCropContext,
+    CurrentWeather,
+    DailyForecastItem,
+    DistrictNormalItem,
+    ForecastContainer,
+    ForecastPeriod,
+    HourlyForecastItem,
+    ManualAssessmentItem,
+    WeatherDataSource,
+    WeatherProvenance,
+    WeatherResponse,
+)
+
+from app.schemas.geo import (
+    GeoReverseResponse,
+    GeoSearchResponse,
+    GeoSearchResultItem,
+)
+

@@ -2,15 +2,16 @@
 
 > **Master Architecture:** [`AgriConnect_GSD_Plan.md`](file:///c:/Users/Venkatesh%20A%20S/Desktop/AgriHUB/AgriConnect_GSD_Plan.md) (v1.3.1)  
 > **Methodology:** Getting Shit Done (GSD)  
-> **Last Updated:** 2026-11-18
+> **Last Updated:** 2026-11-25  
+> **Scope Directive:** Permanent exclusion of irrigation predictions (FAO-56, ET₀, watering quantities, pump runtimes); deferred disease vision model pending public dataset research results.
 
 ---
 
 ## Milestone Execution Status
 
 ```
-[M1: Basic Foundation] -> [M2: Farmer Context Store] -> [M3: Weather & Connectors] -> [M4: Core Agronomic MVP]
-      COMPLETE                     COMPLETE                     READY FOR PLANNING             UPCOMING
+[M1: Basic Foundation] -> [M2: Farmer Context Store] -> [M3: Weather & Connectors] -> [M4: Agromet Risks & Recommender]
+      COMPLETE                     COMPLETE                     COMPLETE                         READY FOR PLANNING
 ```
 
 ---
@@ -35,33 +36,42 @@
 
 ---
 
-### ⏳ Milestone 3 — External Weather & Geocoding Connectors (Next)
-- **Status:** **READY FOR PLANNING**
-- **Reference in Master Plan:** `AgriConnect_GSD_Plan.md` §12 Task 0.3
-- **Planned Scope:**
-  - `OpenMeteoClient` with in-process memory caching (3-hour TTL) for temperature, relative humidity, wind speed, solar radiation, and precipitation.
-  - `GeocodingClient` via OpenStreetMap Nominatim with coordinate caching and village/taluk forward search.
-  - Multi-tier Weather Fallback Hierarchy (In-memory cache $\rightarrow$ 10-year district climatological normals $\rightarrow$ explicit unavailability notice with manual moisture guidance).
-  - Backend integration tests simulating API timeouts, transient network outages, and cached fallbacks.
-  - Integration with registered farm coordinates from Milestone 2.
+### ✅ Milestone 3 — External Weather & Geocoding Connectors
+- **Status:** **COMPLETE & CLOSED**
+- **Plan:** [`.planning/MILESTONE_3_PLAN.md`](file:///c:/Users/Venkatesh%20A%20S/Desktop/AgriHUB/.planning/MILESTONE_3_PLAN.md)
+- **Audit Report:** [`.planning/MILESTONE_3_PHASE5_FINAL_AUDIT.md`](file:///c:/Users/Venkatesh%20A%20S/Desktop/AgriHUB/.planning/MILESTONE_3_PHASE5_FINAL_AUDIT.md)
+- **Scope:** Open-Meteo client with 4-tier fallback hierarchy (Live $\to$ Fresh Cache $\le 3$h $\to$ Stale Cache $\le 24$h $\to$ Climatological Normals $\to$ Manual Field Observation), Nominatim geocoding connector with shared 1.0s rate limiter and cross-event-loop lock resilience, weather cockpit, and farm coordinate resolution.
+- **Outcome:** 80/80 backend pytest tests passed, 25/25 E2E integration scenarios verified (74 assertions), clean TypeScript compilation, and 100% English/Kannada key parity.
 
 ---
 
-### 🔮 Milestone 4 — Core Agronomic Decision Engines (P1 MVP)
-- **Status:** **UPCOMING**
-- **Reference in Master Plan:** `AgriConnect_GSD_Plan.md` §12 Phase P1
-- **Planned Scope:**
-  - FAO-56 Penman-Monteith reference evapotranspiration ($ET_0$) calculation and $K_c$ crop stage lookup.
-  - Configurable irrigation application efficiencies (`irrigation_efficiencies.json`).
-  - Runtime hour calculation based on pump discharge rate with provenance badges.
-  - Weather risk rules and IMD AAS bulletin mapping.
-  - Incremental crop disease photo upload interface with provisional confidence calibration gate.
-  - Rule-based hybrid crop recommender (v1).
+### ✅ Frontend UX Redesign (Phases 1–4)
+- **Status:** **COMPLETE & VERIFIED**
+- **Plan:** [`.planning/FRONTEND_UX_REDESIGN_PLAN.md`](file:///c:/Users/Venkatesh%20A%20S/Desktop/AgriHUB/.planning/FRONTEND_UX_REDESIGN_PLAN.md)
+- **Scope:** Accessible typography and color tokens; responsive `BottomNav` and top sticky `FarmSwitcher`; decomposed dashboard cockpit (`FarmHeader`, `CropTimeline`, `QuickActions`, `WeatherSection`, `FarmInfraCard`); mobile 2-step `FarmSetupWizard` with progress tracking; mobile bottom-sheet `AuthModal` with numeric keypad and +91 prefix; dedicated `SettingsDrawer` preserving DPDP governance.
+- **Outcome:** Vite production build clean, zero TypeScript errors, 80/80 backend tests passing, 224 localized keys with 100% bilingual parity.
+
+---
+
+### ⏳ Milestone 4 — Core Agronomic Decision Engines (Agromet Risks & Crop Suitability)
+- **Status:** **READY FOR PLANNING / AWAITING APPROVAL**
+- **Plan:** [`.planning/NEXT_MILESTONE_PLAN.md`](file:///c:/Users/Venkatesh%20A%20S/Desktop/AgriHUB/.planning/NEXT_MILESTONE_PLAN.md) (v2.0)
+- **Scope Directives:**
+  - **Permanent Exclusion:** All irrigation predictions (FAO-56, $ET_0$, watering volumes, pump runtimes) permanently removed.
+  - **Deferred Exclusion:** Disease vision model deferred pending user public dataset research results.
+  - **Preserved Context:** Farm infrastructure fields (`soil_type`, `water_source`, `water_availability`, `irrigation_type`, `pump_discharge_rate`, `pump_rate_provenance`) preserved as descriptive farmer profile assets.
+- **Planned Focus:**
+  1. Deterministic agrometeorological weather-risk engine (wind drift and rainfall wash-off spray viability, heavy rain drainage warning, crop thermal stress alerts).
+  2. Rule-based crop suitability recommender using verified agronomic rules (matching soil, water availability, and calendar season against catalog crops).
+  3. Farmer-specific advisory API with ownership validation and DPDP consent interlock.
+  4. Frontend advisory integration (`AgrometRiskCard`, `CropRecommenderCard`, dashboard section, mobile navigation).
+  5. Bilingual localization and comprehensive testing.
 
 ---
 
 ### 🔮 Future Milestones (P2–P5)
-- **Phase P2:** Market Intelligence (APMC Mandi prices, sell vs. store engine) & Telegram Bot Adapter.
-- **Phase P3:** Government Assistance & Subsidies Matcher (`schemes_db.json`, KCC guide).
-- **Phase P4:** Production Scaling (PostgreSQL migration, Indian DLT SMS gateway, expanded Indian languages).
-- **Phase P5:** Omnichannel Reach (WhatsApp Cloud API, offline PWA service worker, telephony IVR).
+- **Phase P2 (Milestone 5A):** Market Intelligence (APMC Mandi prices, nearby comparison, benchmark provenance) — **COMPLETE & VERIFIED** ✅
+- **Phase P2 (Milestone 5B):** Telegram Bot Adapter (secure deep-link token binding, private-chat webhook, EN/KN commands reusing existing services) — **COMPLETE & VERIFIED** ✅ (9/9 M5B tests; 153/153 backend regression)
+- **Phase P3 (Milestone 6):** Government Assistance & Subsidies Matcher (`schemes_db.json`, KCC guide) — **COMPLETE & VERIFIED** ✅ (Phases 1–4 complete; 18/18 M6 backend tests; 171/171 backend regression; 6/6 frontend tests; 317-key EN/KN parity).
+- **Phase P4 (Milestone 7):** Production Scaling (PostgreSQL migration, Indian DLT SMS gateway, expanded Indian languages).
+- **Phase P5 (Milestone 8):** Omnichannel Reach (WhatsApp Cloud API, offline PWA service worker, telephony IVR).

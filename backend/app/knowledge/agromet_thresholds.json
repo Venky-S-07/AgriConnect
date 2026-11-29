@@ -1,0 +1,235 @@
+{
+  "rule_metadata": {
+    "source": "IMD Agrometeorological Advisory Services (AAS) Bulletins, ICAR Operational Field Practices & FAO Agrometeorological Guidelines.",
+    "units": "Wind speed: km/h; Precipitation: mm; Precipitation probability: %; Temperature: °C",
+    "applicability": "Foliar spray operational viability, thermal stress monitoring, and heavy rain drainage management in peninsular India.",
+    "limitations": "Meteorological viability indicator only. Does NOT evaluate specific chemical labels, canopy microclimates, droplet sizes, or disease pressure. Absolutely NO chemical products, pesticides, fungicides, or dosages are prescribed. All thresholds are operational decision aids and not universal physical constants."
+  },
+  "spray_window": {
+    "wind_thresholds_kmh": {
+      "favorable_max": 15.0,
+      "caution_max": 25.0
+    },
+    "precip_probability_pct": {
+      "favorable_max": 30.0,
+      "caution_max": 60.0
+    },
+    "precipitation_mm": {
+      "favorable_max": 0.0,
+      "caution_max": 1.0
+    },
+    "guidance": {
+      "favorable": {
+        "en": "Favorable meteorological window for field foliar operations. Light wind speeds and low precipitation risk minimize chemical drift and wash-off.",
+        "kn": "ಕಡಿಮೆ ಗಾಳಿ ಮತ್ತು ಮಳೆಯ ಸಂಭವವಿಲ್ಲದಿರುವುದರಿಂದ ಕೃಷಿ ಸಿಂಪರಣೆಗೆ ಹವಾಮಾನ ಅನುಕೂಲಕರವಾಗಿದೆ."
+      },
+      "caution_wind": {
+        "en": "Moderate wind speeds (15–25 km/h). Potential risk of droplet drift. Avoid fine mist nozzles; proceed only during early morning calm if necessary.",
+        "kn": "ಮಧ್ಯಮ ಗಾಳಿಯ ವೇಗ (15-25 ಕಿ.ಮೀ/ಗಂ). ಔಷಧ ತುಂತುರು ಪಕ್ಕದ ಬೆಳೆಗಳಿಗೆ ಹಾರುವ ಸಾಧ್ಯತೆಯಿದೆ. ಬೆಳಿಗ್ಗೆ ಗಾಳಿ ಕಡಿಮೆಯಿದ್ದಾಗ ಮಾತ್ರ ಗಮನವಿಟ್ಟು ಸಿಂಪಡಿಸಿ."
+      },
+      "caution_rain": {
+        "en": "Moderate rain probability (30–60%). Chance of precipitation wash-off within 6 hours. Ensure spray has adequate rainfastness time.",
+        "kn": "ಮಳೆಯ ಸಾಧಾರಣ ಸಂಭವನೀಯತೆ (30-60%). ಸಿಂಪಡಿಸಿದ ಔಷಧ ಮಳೆಯಿಂದ ತೊಳೆದುಹೋಗುವ ಸಾಧ್ಯತೆಯಿದೆ."
+      },
+      "caution_both": {
+        "en": "Moderate wind speeds and rain probability. Sub-optimal conditions. Postpone foliar operations unless urgent.",
+        "kn": "ಗಾಳಿ ಮತ್ತು ಮಳೆ ಎರಡರ ಸಾಧಾರಣ ಅಪಾಯವಿದೆ. ಅನಿವಾರ್ಯವಲ್ಲದಿದ್ದರೆ ಸಿಂಪರಣೆಯನ್ನು ಮುಂದೂಡುವುದು ಒಳಿತು."
+      },
+      "unfavorable_wind": {
+        "en": "High wind speeds (>25 km/h). Severe chemical drift hazard. Foliar spraying will miss target foliage and contaminate non-target areas. DO NOT SPRAY.",
+        "kn": "ತೀವ್ರ ಗಾಳಿಯ ವೇಗ (>25 ಕಿ.ಮೀ/ಗಂ). ಔಷಧ ಹಾರಿಹೋಗುವ ಅಪಾಯ ಹೆಚ್ಚಿರುವುದರಿಂದ ಸಿಂಪರಣೆ ಮಾಡಬೇಡಿ."
+      },
+      "unfavorable_rain": {
+        "en": "High precipitation probability (>60%) or active rainfall. Foliar applications will be washed off, causing chemical loss and runoff. DO NOT SPRAY.",
+        "kn": "ಹೆಚ್ಚಿನ ಮಳೆ ಸಂಭವನೀಯತೆ (>60%) ಅಥವಾ ಮಳೆ ಬೀಳುತ್ತಿರುವುದರಿಂದ ಔಷಧ ನೀರಿನಲ್ಲಿ ಕೊಚ್ಚಿಹೋಗುತ್ತದೆ. ಸಿಂಪರಣೆ ಮಾಡಬೇಡಿ."
+      },
+      "unfavorable_both": {
+        "en": "High wind speeds and rainfall expected. Completely unfavorable for foliar operations. DO NOT SPRAY.",
+        "kn": "ತೀವ್ರ ಗಾಳಿ ಮತ್ತು ಮಳೆಯ ಮುನ್ಸೂಚನೆ ಇರುವುದರಿಂದ ಯಾವುದೇ ಸಿಂಪರಣೆ ಕಾರ್ಯವನ್ನು ಕೈಗೊಳ್ಳಬೇಡಿ."
+      },
+      "unsupported": {
+        "en": "Live wind and precipitation data are unavailable. Spray feasibility cannot be determined safely. Manually inspect field conditions before any operations.",
+        "kn": "ಲೈವ್ ಗಾಳಿ ಮತ್ತು ಮಳೆಯ ಮಾಹಿತಿ ಲಭ್ಯವಿಲ್ಲ. ಸಿಂಪರಣಾ ಸಾಧ್ಯತೆಯನ್ನು ನಿರ್ಧರಿಸಲಾಗುವುದಿಲ್ಲ. ಹೊಲದಲ್ಲಿ ಪ್ರತ್ಯಕ್ಷ ಪರಿಶೀಲನೆ ನಡೆಸಿ."
+      }
+    },
+    "safety_disclaimer": {
+      "en": "Meteorological viability indicator only. Does NOT recommend any chemical product, fungicide, pesticide, or dosage. Always follow official product label safety directions.",
+      "kn": "ಇದು ಕೇವಲ ಹವಾಮಾನ ಆಧಾರಿತ ಸಿಂಪರಣಾ ಸಾಧ್ಯತೆಯ ಸೂಚಕ. ಯಾವುದೇ ರಾಸಾಯನಿಕ ಅಥವಾ ಪ್ರಮಾಣವನ್ನು ಶಿಫಾರಸು ಮಾಡುವುದಿಲ್ಲ. ಯಾವಾಗಲೂ ಅಧಿಕೃತ ಲೇಬಲ್ ಸೂಚನೆಗಳನ್ನು ಪಾಲಿಸಿ."
+    }
+  },
+  "heavy_rain_alert": {
+    "threshold_precip_mm": 10.0,
+    "threshold_precip_prob_pct": 60.0,
+    "warning": {
+      "en": "Heavy rainfall expected in the next 24 hours (>=10 mm or >=60% probability). Ensure plot drainage channels are clear to prevent waterlogging. Suspend foliar spraying and fertilizer broadcasting to avoid chemical runoff.",
+      "kn": "ಮುಂದಿನ 24 ಗಂಟೆಗಳಲ್ಲಿ ಭಾರಿ ಮಳೆಯಾಗುವ ಸಾಧ್ಯತೆ ಇದೆ (>=10 ಮಿ.ಮೀ ಅಥವಾ >=60% ಸಂಭವ). ನೀರು ನಿಲ್ಲದಂತೆ ಹೊಲದ ಬಸಿಗಾಲುವೆಗಳನ್ನು ತೆರವುಗೊಳಿಸಿ. ರಸಗೊಬ್ಬರ ಮತ್ತು ಔಷಧ ಸಿಂಪರಣೆಯನ್ನು ಮುಂದೂಡಿ."
+    }
+  },
+  "crop_thermal_thresholds": {
+    "default_crop": {
+      "optimal_temp_min_c": 15.0,
+      "optimal_temp_max_c": 35.0,
+      "heat_stress_threshold_c": 38.0,
+      "cold_stress_threshold_c": 10.0,
+      "sensitive_stages": ["FLOWERING", "YIELD_FORMATION"],
+      "heat_stress_note": {
+        "en": "Maximum temperature exceeds 38°C. Crops may experience high vapor pressure deficit, wilting, and accelerated moisture depletion.",
+        "kn": "ಗರಿಷ್ಠ ತಾಪಮಾನವು 38°C ಮೀರಿದೆ. ಬೆಳೆಗಳು ನೀರಿನ ಒತ್ತಡ ಮತ್ತು ಬಾಡುವಿಕೆಯನ್ನು ಅನುಭವಿಸಬಹುದು."
+      },
+      "cold_stress_note": {
+        "en": "Minimum temperature falls below 10°C. Cold conditions may slow vegetative growth and delay flowering.",
+        "kn": "ಕನಿಷ್ಠ ತಾಪಮಾನವು 10°C ಗಿಂತ ಕಡಿಮೆಯಾಗಿದೆ. ಶೀತ ವಾತಾವರಣವು ಬೆಳವಣಿಗೆಯನ್ನು ನಿಧಾನಗೊಳಿಸಬಹುದು."
+      }
+    },
+    "tomato": {
+      "optimal_temp_min_c": 18.0,
+      "optimal_temp_max_c": 30.0,
+      "heat_stress_threshold_c": 35.0,
+      "cold_stress_threshold_c": 12.0,
+      "sensitive_stages": ["FLOWERING", "YIELD_FORMATION"],
+      "heat_stress_note": {
+        "en": "Day temperatures above 35°C (or night temperatures above 24°C) cause severe flower drop, poor pollen viability, and reduced fruit setting in Tomato.",
+        "kn": "ತಾಪಮಾನವು 35°C ಮೀರಿದರೆ ಟೊಮೆಟೊ ಹೂವುಗಳು ಉದುರುತ್ತವೆ, ಪರಾಗಸ್ಪರ್ಶ ಕುಂಠಿತಗೊಂಡು ಕಾಯಿ ಕಟ್ಟುವುದು ಕಡಿಮೆಯಾಗುತ್ತದೆ."
+      },
+      "cold_stress_note": {
+        "en": "Temperatures below 12°C slow tomato vegetative expansion and cause poor fruit coloring and catfacing deformities.",
+        "kn": "ತಾಪಮಾನ 12°C ಗಿಂತ ಕಡಿಮೆಯಾದರೆ ಬೆಳವಣಿಗೆ ಕುಂಠಿತವಾಗಿ ಕಾಯಿಗಳ ಬಣ್ಣ ಮತ್ತು ಆಕಾರ ವಿಕಾರವಾಗಬಹುದು."
+      }
+    },
+    "ragi": {
+      "optimal_temp_min_c": 18.0,
+      "optimal_temp_max_c": 34.0,
+      "heat_stress_threshold_c": 37.0,
+      "cold_stress_threshold_c": 12.0,
+      "sensitive_stages": ["FLOWERING", "YIELD_FORMATION"],
+      "heat_stress_note": {
+        "en": "Extreme heat during flowering (>37°C) causes panicle desiccation and lower grain-filling percentage.",
+        "kn": "ಹೂವಾಡುವ ಹಂತದಲ್ಲಿ 37°C ಗಿಂತ ಹೆಚ್ಚು ತಾಪಮಾನವಿದ್ದರೆ ತೆನೆಗಳು ಒಣಗಿ ಕಾಳು ತುಂಬುವಿಕೆ ಕಡಿಮೆಯಾಗುತ್ತದೆ."
+      },
+      "cold_stress_note": {
+        "en": "Minimum temperatures below 12°C during vegetative stage restrict tillering and delay earhead emergence.",
+        "kn": "12°C ಗಿಂತ ಕಡಿಮೆ ತಾಪಮಾನವಿದ್ದರೆ ರಾಗಿ ಪಿಳ್ಳೆ ಒಡೆಯುವುದು ನಿಧಾನವಾಗುತ್ತದೆ."
+      }
+    },
+    "maize": {
+      "optimal_temp_min_c": 18.0,
+      "optimal_temp_max_c": 32.0,
+      "heat_stress_threshold_c": 36.0,
+      "cold_stress_threshold_c": 10.0,
+      "sensitive_stages": ["FLOWERING", "YIELD_FORMATION"],
+      "heat_stress_note": {
+        "en": "Temperatures exceeding 36°C during silking and tasseling dehydrate silks and kill pollen within hours, leading to scattered grain formation.",
+        "kn": "ತೆನೆ ಮತ್ತು ರೇಷ್ಮೆ ಬರುವ ಹಂತದಲ್ಲಿ 36°C ಗಿಂತ ಹೆಚ್ಚಿನ ತಾಪಮಾನವಿದ್ದರೆ ಪರಾಗ ಒಣಗಿ ಮೆಕ್ಕೆಜೋಳದಲ್ಲಿ ಕಾಳು ಕಟ್ಟುವುದಿಲ್ಲ."
+      },
+      "cold_stress_note": {
+        "en": "Temperatures below 10°C severely impede maize germination, leaf emergence, and phosphorus uptake.",
+        "kn": "10°C ಗಿಂತ ಕಡಿಮೆ ತಾಪಮಾನವು ಮೆಕ್ಕೆಜೋಳದ ಸಸ್ಯ ಬೆಳವಣಿಗೆಯನ್ನು ಕುಂಠಿತಗೊಳಿಸುತ್ತದೆ."
+      }
+    },
+    "paddy": {
+      "optimal_temp_min_c": 20.0,
+      "optimal_temp_max_c": 33.0,
+      "heat_stress_threshold_c": 36.0,
+      "cold_stress_threshold_c": 15.0,
+      "sensitive_stages": ["FLOWERING", "YIELD_FORMATION"],
+      "heat_stress_note": {
+        "en": "High temperatures (>36°C) at anthesis cause spikelet sterility and high percentage of chaffy grains in rice.",
+        "kn": "ಹೂವಾಡುವ ಹಂತದಲ್ಲಿ 36°C ಗಿಂತ ಹೆಚ್ಚಿನ ಬಿಸಿಲಿದ್ದರೆ ಭತ್ತದ ಕಾಳು ಕಟ್ಟದೆ ಜೊಳ್ಳು ಹೆಚ್ಚಾಗುತ್ತದೆ."
+      },
+      "cold_stress_note": {
+        "en": "Temperatures below 15°C at panicle initiation induce spikelet sterility and incomplete panicle exertion.",
+        "kn": "15°C ಗಿಂತ ಕಡಿಮೆ ತಾಪಮಾನವು ತೆನೆ ಹೊರಬರುವುದನ್ನು ತಡೆದು ಇಳುವರಿ ಕಡಿಮೆ ಮಾಡುತ್ತದೆ."
+      }
+    },
+    "groundnut": {
+      "optimal_temp_min_c": 20.0,
+      "optimal_temp_max_c": 32.0,
+      "heat_stress_threshold_c": 35.0,
+      "cold_stress_threshold_c": 15.0,
+      "sensitive_stages": ["FLOWERING", "YIELD_FORMATION"],
+      "heat_stress_note": {
+        "en": "Temperatures above 35°C reduce flowering intensity, peg elongation, and increase pod abortion in groundnut.",
+        "kn": "35°C ಗಿಂತ ಹೆಚ್ಚಿನ ತಾಪಮಾನವು ಕಡಲೆಕಾಯಿಯಲ್ಲಿ ಊಡು ಬಿಡುವುದನ್ನು ಮತ್ತು ಕಾಯಿ ಕಟ್ಟುವುದುನ್ನು ಕುಂಠಿತಗೊಳಿಸುತ್ತದೆ."
+      },
+      "cold_stress_note": {
+        "en": "Temperatures below 15°C prolong the vegetative cycle and retard pod filling.",
+        "kn": "15°C ಗಿಂತ ಕಡಿಮೆ ತಾಪಮಾನವು ಕಾಯಿ ಮಾಗುವುದನ್ನು ತಡಮಾಡುತ್ತದೆ."
+      }
+    },
+    "cotton": {
+      "optimal_temp_min_c": 21.0,
+      "optimal_temp_max_c": 34.0,
+      "heat_stress_threshold_c": 38.0,
+      "cold_stress_threshold_c": 15.0,
+      "sensitive_stages": ["FLOWERING", "YIELD_FORMATION"],
+      "heat_stress_note": {
+        "en": "Sustained temperatures above 38°C cause excessive square and young boll shedding in cotton.",
+        "kn": "38°C ಗಿಂತ ಹೆಚ್ಚಿನ ತಾಪಮಾನವಿದ್ದರೆ ಹತ್ತಿ ಹೂಮೊಗ್ಗು ಮತ್ತು ಎಳೆ ಕಾಯಿಗಳು ಉದುರುತ್ತವೆ."
+      },
+      "cold_stress_note": {
+        "en": "Temperatures below 15°C slow vegetative growth and delay boll maturation and opening.",
+        "kn": "15°C ಗಿಂತ ಕಡಿಮೆ ತಾಪಮಾನವು ಕಾಯಿ ಬಿರಿಯುವುದನ್ನು ತಡಮಾಡುತ್ತದೆ."
+      }
+    },
+    "onion": {
+      "optimal_temp_min_c": 13.0,
+      "optimal_temp_max_c": 28.0,
+      "heat_stress_threshold_c": 35.0,
+      "cold_stress_threshold_c": 8.0,
+      "sensitive_stages": ["YIELD_FORMATION"],
+      "heat_stress_note": {
+        "en": "Temperatures above 35°C during bulb maturation accelerate premature leaf drying and sunburn of exposed bulbs.",
+        "kn": "35°C ಗಿಂತ ಹೆಚ್ಚಿನ ಬಿಸಿಲಿದ್ದರೆ ಈರುಳ್ಳಿ ಸೊಪ್ಪು ಬೇಗನೆ ಒಣಗಿ ಗಡ್ಡೆ ಕಪ್ಪಾಗುವ ಅಪಾಯವಿರುತ್ತದೆ."
+      },
+      "cold_stress_note": {
+        "en": "Sustained chilling (<8°C) in onions triggers undesirable physiological bolting (premature seed stalk emergence).",
+        "kn": "8°C ಗಿಂತ ಕಡಿಮೆ ತಾಪಮಾನವಿದ್ದರೆ ಈರುಳ್ಳಿಯಲ್ಲಿ ಗಡ್ಡೆ ಕಟ್ಟುವ ಮೊದಲೇ ಹೂವಿನ ದಂಟು ಬರುತ್ತದೆ."
+      }
+    },
+    "wheat": {
+      "optimal_temp_min_c": 12.0,
+      "optimal_temp_max_c": 25.0,
+      "heat_stress_threshold_c": 30.0,
+      "cold_stress_threshold_c": 4.0,
+      "sensitive_stages": ["FLOWERING", "YIELD_FORMATION"],
+      "heat_stress_note": {
+        "en": "Terminal heat stress (>30°C) during grain filling drastically shrinks wheat kernel weight and causes forced maturity.",
+        "kn": "ಕಾಳು ತುಂಬುವ ಹಂತದಲ್ಲಿ 30°C ಗಿಂತ ಹೆಚ್ಚಿನ ತಾಪಮಾನವಿದ್ದರೆ ಗೋಧಿ ಕಾಳುಗಳು ಸುಕ್ಕುಗಟ್ಟಿ ತೂಕ ಕಡಿಮೆಯಾಗುತ್ತದೆ."
+      },
+      "cold_stress_note": {
+        "en": "Freezing temperatures (<4°C) during heading cause floret sterility in wheat.",
+        "kn": "4°C ಗಿಂತ ಕಡಿಮೆ ಶೀತವಿದ್ದರೆ ತೆನೆಯಲ್ಲಿ ಕಾಳು ಕಟ್ಟದೆ ಬಂಜೆತನ ಉಂಟಾಗುತ್ತದೆ."
+      }
+    },
+    "bengal_gram": {
+      "optimal_temp_min_c": 15.0,
+      "optimal_temp_max_c": 28.0,
+      "heat_stress_threshold_c": 33.0,
+      "cold_stress_threshold_c": 8.0,
+      "sensitive_stages": ["FLOWERING", "YIELD_FORMATION"],
+      "heat_stress_note": {
+        "en": "Temperatures above 33°C during pod setting cause flower drop and unfertilized pod abortion in chickpea.",
+        "kn": "ಕಡಲೆಯಲ್ಲಿ ಹೂವಾಡುವ ಹಂತದಲ್ಲಿ 33°C ಗಿಂತ ಹೆಚ್ಚಿನ ಬಿಸಿಲಿದ್ದರೆ ಹೂವು ಉದುರಿ ಕಾಯಿ ಕಟ್ಟುವುದಿಲ್ಲ."
+      },
+      "cold_stress_note": {
+        "en": "Night frost or temperatures below 8°C cause severe flower and pod drop.",
+        "kn": "8°C ಗಿಂತ ಕಡಿಮೆ ಚಳಿಯಿದ್ದರೆ ಹೂವು ಮತ್ತು ಎಳೆ ಕಾಯಿಗಳು ಉದುರುತ್ತವೆ."
+      }
+    },
+    "sugarcane": {
+      "optimal_temp_min_c": 20.0,
+      "optimal_temp_max_c": 35.0,
+      "heat_stress_threshold_c": 40.0,
+      "cold_stress_threshold_c": 12.0,
+      "sensitive_stages": ["VEGETATIVE", "YIELD_FORMATION"],
+      "heat_stress_note": {
+        "en": "Extreme heat (>40°C) without sufficient canopy moisture increases stalk fiber and causes cane desiccation.",
+        "kn": "40°C ಗಿಂತ ಹೆಚ್ಚಿನ ತಾಪಮಾನವಿದ್ದರೆ ಕಬ್ಬಿನಲ್ಲಿ ರಸದ ಪ್ರಮಾಣ ಕಡಿಮೆಯಾಗಿ ನಾರು ಹೆಚ್ಚಾಗುತ್ತದೆ."
+      },
+      "cold_stress_note": {
+        "en": "Temperatures below 12°C suppress cane elongation and sprout emergence.",
+        "kn": "12°C ಗಿಂತ ಕಡಿಮೆ ತಾಪಮಾನವು ಕಬ್ಬಿನ ಗೆಣ್ಣುಗಳ ಬೆಳವಣಿಗೆಯನ್ನು ಕುಂಠಿತಗೊಳಿಸುತ್ತದೆ."
+      }
+    }
+  }
+}

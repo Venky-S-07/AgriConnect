@@ -1,0 +1,150 @@
+{
+  "_metadata": {
+    "description": "Verified geographic coordinates of principal Karnataka APMC market yards.",
+    "source": "OpenStreetMap / e-NAM / REMS Karnataka verified APMC market yard polygon centroids",
+    "last_reviewed": "2026-11",
+    "disclaimer": "Entries represent verified physical APMC yard boundaries/gates, not generic town centers. Mandis not present in this directory do not have verified coordinates and will report distance_km as null."
+  },
+  "mandis": {
+    "kolar": {
+      "canonical_name": "Kolar APMC Market Yard",
+      "district": "Kolar",
+      "latitude": 13.1367,
+      "longitude": 78.1292,
+      "coordinate_provenance": "verified_apmc_yard_osm"
+    },
+    "yeshwanthpur": {
+      "canonical_name": "Yeshwanthpur APMC Yard, Bangalore",
+      "district": "Bangalore Urban",
+      "latitude": 13.0243,
+      "longitude": 77.5457,
+      "coordinate_provenance": "verified_apmc_yard_osm"
+    },
+    "mandya": {
+      "canonical_name": "Mandya APMC Market Yard",
+      "district": "Mandya",
+      "latitude": 12.5215,
+      "longitude": 76.8762,
+      "coordinate_provenance": "verified_apmc_yard_osm"
+    },
+    "hubli": {
+      "canonical_name": "Hubballi APMC Yard, Amargol",
+      "district": "Dharwad",
+      "latitude": 15.3942,
+      "longitude": 75.1054,
+      "coordinate_provenance": "verified_apmc_yard_osm"
+    },
+    "shivamogga": {
+      "canonical_name": "Shivamogga APMC Yard",
+      "district": "Shimoga",
+      "latitude": 13.9299,
+      "longitude": 75.5681,
+      "coordinate_provenance": "verified_apmc_yard_osm"
+    },
+    "shimoga": {
+      "canonical_name": "Shivamogga APMC Yard",
+      "district": "Shimoga",
+      "latitude": 13.9299,
+      "longitude": 75.5681,
+      "coordinate_provenance": "verified_apmc_yard_osm"
+    },
+    "mangaluru": {
+      "canonical_name": "Mangaluru APMC Yard, Baikampady",
+      "district": "Dakshina Kannada",
+      "latitude": 12.9463,
+      "longitude": 74.8197,
+      "coordinate_provenance": "verified_apmc_yard_osm"
+    },
+    "mangalore": {
+      "canonical_name": "Mangaluru APMC Yard, Baikampady",
+      "district": "Dakshina Kannada",
+      "latitude": 12.9463,
+      "longitude": 74.8197,
+      "coordinate_provenance": "verified_apmc_yard_osm"
+    },
+    "belagavi": {
+      "canonical_name": "Belagavi APMC Yard",
+      "district": "Belagavi",
+      "latitude": 15.8497,
+      "longitude": 74.4977,
+      "coordinate_provenance": "verified_apmc_yard_osm"
+    },
+    "belgaum": {
+      "canonical_name": "Belagavi APMC Yard",
+      "district": "Belagavi",
+      "latitude": 15.8497,
+      "longitude": 74.4977,
+      "coordinate_provenance": "verified_apmc_yard_osm"
+    },
+    "raichur": {
+      "canonical_name": "Raichur APMC Yard",
+      "district": "Raichur",
+      "latitude": 16.2160,
+      "longitude": 77.3566,
+      "coordinate_provenance": "verified_apmc_yard_osm"
+    },
+    "tumakuru": {
+      "canonical_name": "Tumakuru APMC Yard, Batawadi",
+      "district": "Tumakuru",
+      "latitude": 13.3379,
+      "longitude": 77.1173,
+      "coordinate_provenance": "verified_apmc_yard_osm"
+    },
+    "tumkur": {
+      "canonical_name": "Tumakuru APMC Yard, Batawadi",
+      "district": "Tumakuru",
+      "latitude": 13.3379,
+      "longitude": 77.1173,
+      "coordinate_provenance": "verified_apmc_yard_osm"
+    },
+    "mysuru": {
+      "canonical_name": "Mysuru APMC Yard, Bandipalya",
+      "district": "Mysuru",
+      "latitude": 12.2684,
+      "longitude": 76.6669,
+      "coordinate_provenance": "verified_apmc_yard_osm"
+    },
+    "mysore": {
+      "canonical_name": "Mysuru APMC Yard, Bandipalya",
+      "district": "Mysuru",
+      "latitude": 12.2684,
+      "longitude": 76.6669,
+      "coordinate_provenance": "verified_apmc_yard_osm"
+    },
+    "davanagere": {
+      "canonical_name": "Davanagere APMC Yard",
+      "district": "Davanagere",
+      "latitude": 14.4644,
+      "longitude": 75.9218,
+      "coordinate_provenance": "verified_apmc_yard_osm"
+    },
+    "davangere": {
+      "canonical_name": "Davanagere APMC Yard",
+      "district": "Davanagere",
+      "latitude": 14.4644,
+      "longitude": 75.9218,
+      "coordinate_provenance": "verified_apmc_yard_osm"
+    },
+    "ballari": {
+      "canonical_name": "Ballari APMC Yard",
+      "district": "Ballari",
+      "latitude": 15.1394,
+      "longitude": 76.9214,
+      "coordinate_provenance": "verified_apmc_yard_osm"
+    },
+    "bellary": {
+      "canonical_name": "Ballari APMC Yard",
+      "district": "Ballari",
+      "latitude": 15.1394,
+      "longitude": 76.9214,
+      "coordinate_provenance": "verified_apmc_yard_osm"
+    },
+    "byadgi": {
+      "canonical_name": "Byadgi APMC Yard",
+      "district": "Haveri",
+      "latitude": 14.6869,
+      "longitude": 75.4921,
+      "coordinate_provenance": "verified_apmc_yard_osm"
+    }
+  }
+}

@@ -1,0 +1,323 @@
+{
+  "rule_metadata": {
+    "source": "ICAR Agronomic Package of Practices, Karnataka State Department of Agriculture (KSDA) Zonal Crop Guidelines, and IMD Agromet Advisory Classifications.",
+    "units": "Categorical (Soil texture, Water availability tier, Agro-climatic calendar season).",
+    "applicability": "Peninsular Indian semi-arid and sub-humid cropping systems (specifically Karnataka state agro-climatic zones).",
+    "limitations": "Zonal rule-based baseline. Does not evaluate parcel-level soil pH, electrical conductivity (salinity), organic carbon, micro-nutrient deficiencies, hardpan depth, drainage slope, or local mandi market liquidity. Unverified local ground factors must be cross-checked with local Raitha Samparka Kendras (RSK) or Krishi Vigyan Kendras (KVK)."
+  },
+  "seasons": {
+    "kharif": {
+      "months": [6, 7, 8, 9, 10],
+      "name_en": "Kharif (Monsoon Season)",
+      "name_kn": "ಖಾರೀಫ್ (ಮುಂಗಾರು ಹಂಗಾಮು)"
+    },
+    "rabi": {
+      "months": [10, 11, 12, 1, 2],
+      "name_en": "Rabi (Winter / Post-Monsoon Season)",
+      "name_kn": "ರಬಿ (ಹಿಂಗಾರು ಹಂಗಾಮು)"
+    },
+    "summer": {
+      "months": [2, 3, 4, 5],
+      "name_en": "Summer (Zaid / Pre-Monsoon Season)",
+      "name_kn": "ಬೇಸಿಗೆ (ಮುಂಗಾರಿನ ಮುಂಚಿನ ಹಂಗಾಮು)"
+    }
+  },
+  "water_hierarchy": {
+    "Scarce": 1,
+    "Limited": 2,
+    "Adequate": 3,
+    "Abundant": 4
+  },
+  "crops": [
+    {
+      "crop_id": "ragi",
+      "name_en": "Finger Millet (Ragi)",
+      "name_kn": "ರಾಗಿ",
+      "suitable_seasons": ["kharif", "summer"],
+      "optimal_soils": ["Red Soil", "Sandy Loam", "Loam"],
+      "tolerated_soils": ["Alluvial"],
+      "unfavorable_soils": ["Clay"],
+      "min_water_tier": "Scarce",
+      "optimal_water_tiers": ["Limited", "Adequate"],
+      "reasons": {
+        "highly_suitable": {
+          "en": "Finger Millet is exceptionally well-suited for Red Soil and Sandy Loam with Limited to Adequate water during Kharif season. Highly drought-hardy and resilient.",
+          "kn": "ರಾಗಿಯು ಕೆಂಪು ಮಣ್ಣು ಮತ್ತು ಮರಳು ಮಿಶ್ರಿತ ಗೋಡು ಮಣ್ಣಿಗೆ ಅತ್ಯಂತ ಸೂಕ್ತವಾಗಿದ್ದು, ಮುಂಗಾರಿನಲ್ಲಿ ಮಿತ ನೀರಿನಲ್ಲೂ ಉತ್ತಮ ಇಳುವರಿ ನೀಡುವ ಬರ-ನಿರೋಧಕ ಬೆಳೆಯಾಗಿದೆ."
+        },
+        "moderately_suitable": {
+          "en": "Can be cultivated with supplementary irrigation in summer or in alluvial soils, provided waterlogging is avoided.",
+          "kn": "ಬೇಸಿಗೆಯಲ್ಲಿ ಪೂರಕ ನೀರಾವರಿಯೊಂದಿಗೆ ಅಥವಾ ಮೆಕ್ಕಲು ಮಣ್ಣಿನಲ್ಲಿ ಬೆಳೆಯಬಹುದು, ಆದರೆ ನೀರು ನಿಲ್ಲದಂತೆ ನೋಡಿಕೊಳ್ಳಬೇಕು."
+        },
+        "unfavorable_soil": {
+          "en": "Heavy clay soils have poor internal drainage and crusting tendencies, which hinder seedling emergence and cause root suffocation in Ragi.",
+          "kn": "ಭಾರವಾದ ಜೇಡಿ ಮಣ್ಣಿನಲ್ಲಿ ನೀರು ಸುಲಭವಾಗಿ ಬಸಿಯುವುದಿಲ್ಲವಾದ್ದರಿಂದ ರಾಗಿ ಮೊಳಕೆಯೊಡೆಯಲು ಮತ್ತು ಬೇರುಗಳ ಬೆಳವಣಿಗೆಗೆ ಅಡ್ಡಿಯಾಗುತ್ತದೆ."
+        },
+        "unfavorable_season": {
+          "en": "Ragi is primarily a warm Kharif crop. Winter (Rabi) cold reduces tillering and delays maturity unless specific cold-tolerant regional landraces are used.",
+          "kn": "ರಾಗಿಯು ಮುಖ್ಯವಾಗಿ ಮುಂಗಾರು ಬೆಳೆಯಾಗಿದೆ. ಚಳಿಗಾಲದ ಶೀತ ವಾತಾವರಣವು ಪಿಳ್ಳೆ ಒಡೆಯುವುದನ್ನು ಕುಂಠಿತಗೊಳಿಸುತ್ತದೆ."
+        }
+      }
+    },
+    {
+      "crop_id": "tomato",
+      "name_en": "Tomato",
+      "name_kn": "ಟೊಮೆಟೊ",
+      "suitable_seasons": ["kharif", "rabi", "summer"],
+      "optimal_soils": ["Red Soil", "Loam", "Sandy Loam"],
+      "tolerated_soils": ["Alluvial", "Black Soil"],
+      "unfavorable_soils": ["Clay"],
+      "min_water_tier": "Adequate",
+      "optimal_water_tiers": ["Adequate", "Abundant"],
+      "reasons": {
+        "highly_suitable": {
+          "en": "Tomatoes thrive in deep, well-drained Red Soil and Loam with Adequate water. Excellent agronomic fit for peninsular commercial cultivation.",
+          "kn": "ಟೊಮೆಟೊ ಉತ್ತಮ ನೀರು ಬಸಿದುಹೋಗುವ ಆಳವಾದ ಕೆಂಪು ಮತ್ತು ಗೋಡು ಮಣ್ಣಿನಲ್ಲಿ ಸಾಕಷ್ಟು ನೀರಿನ ಲಭ್ಯತೆಯೊಂದಿಗೆ ಅತ್ಯುತ್ತಮವಾಗಿ ಬೆಳೆಯುತ್ತದೆ."
+        },
+        "moderately_suitable": {
+          "en": "Suitable in Black Soil or during hot summer months if adequate irrigation and heat/virus protection measures are maintained.",
+          "kn": "ಕಪ್ಪು ಮಣ್ಣಿನಲ್ಲಿ ಅಥವಾ ಬೇಸಿಗೆಯಲ್ಲಿ ಸಾಕಷ್ಟು ನೀರು ಮತ್ತು ರೋಗ ರಕ್ಷಣಾ ಕ್ರಮಗಳೊಂದಿಗೆ ಸಾಧಾರಣವಾಗಿ ಬೆಳೆಯಬಹುದು."
+        },
+        "unfavorable_soil": {
+          "en": "Poorly drained, heavy clay soils promote bacterial wilt, root-rot, and blossom-end rot in solanaceous vegetables.",
+          "kn": "ನೀರು ಬಸಿಯದ ಜೇಡಿ ಮಣ್ಣಿನಲ್ಲಿ ಬೇರು ಕೊಳೆತ ಮತ್ತು ಸೊರಗು ರೋಗದ ಅಪಾಯ ಹೆಚ್ಚಾಗಿರುತ್ತದೆ."
+        },
+        "unfavorable_water": {
+          "en": "Tomatoes are sensitive to moisture stress during flowering and fruit setting. Scarce or Limited water causes severe blossom drop and poor fruit size.",
+          "kn": "ಟೊಮೆಟೊ ಹೂವಾಡುವ ಮತ್ತು ಕಾಯಿ ಕಚ್ಚುವ ಹಂತದಲ್ಲಿ ನೀರಿನ ಕೊರತೆಯಾದರೆ ಹೂವು ಉದುರಿ ಇಳುವರಿ ಗಣನೀಯವಾಗಿ ಕಡಿಮೆಯಾಗುತ್ತದೆ."
+        }
+      }
+    },
+    {
+      "crop_id": "maize",
+      "name_en": "Maize (Corn)",
+      "name_kn": "ಮೆಕ್ಕೆಜೋಳ",
+      "suitable_seasons": ["kharif", "rabi"],
+      "optimal_soils": ["Alluvial", "Loam", "Red Soil", "Black Soil"],
+      "tolerated_soils": ["Sandy Loam"],
+      "unfavorable_soils": ["Clay"],
+      "min_water_tier": "Adequate",
+      "optimal_water_tiers": ["Adequate", "Abundant"],
+      "reasons": {
+        "highly_suitable": {
+          "en": "Maize requires deep, fertile, well-aerated soils with Adequate water. Excellent nutrient uptake in Red and Black soils during Kharif and Rabi.",
+          "kn": "ಮೆಕ್ಕೆಜೋಳಕ್ಕೆ ಫಲವತ್ತಾದ, ನೀರು ಬಸಿಯುವ ಕೆಂಪು ಅಥವಾ ಕಪ್ಪು ಮಣ್ಣು ಮತ್ತು ಸಾಕಷ್ಟು ನೀರಿನ ಅಗತ್ಯವಿದ್ದು, ಮುಂಗಾರು ಮತ್ತು ಹಿಂಗಾರಿಗೆ ಸೂಕ್ತವಾಗಿದೆ."
+        },
+        "moderately_suitable": {
+          "en": "Can be grown in lighter sandy loam soils with frequent irrigation and balanced fertilization.",
+          "kn": "ಹಗುರವಾದ ಮರಳು ಮಿಶ್ರಿತ ಗೋಡು ಮಣ್ಣಿನಲ್ಲಿ ನಿಯಮಿತ ನೀರಾವರಿಯೊಂದಿಗೆ ಸಾಧಾರಣವಾಗಿ ಬೆಳೆಯಬಹುದು."
+        },
+        "unfavorable_soil": {
+          "en": "Waterlogged or compact heavy clay soils severely stunt maize root respiration and cause seedling mortality.",
+          "kn": "ನೀರು ನಿಲ್ಲುವ ಅಥವಾ ಗಟ್ಟಿಯಾದ ಜೇಡಿ ಮಣ್ಣಿನಲ್ಲಿ ಮೆಕ್ಕೆಜೋಳದ ಬೇರುಗಳಿಗೆ ಗಾಳಿ ಸಿಗದೆ ಸಸಿಗಳು ಹಳದಿಯಾಗಿ ಸಾಯುತ್ತವೆ."
+        },
+        "unfavorable_water": {
+          "en": "Maize is highly sensitive to drought during tasseling and silking. Limited or Scarce water availability leads to severe barrenness.",
+          "kn": "ತೆನೆ ಮೂಡುವ ಮತ್ತು ರೇಷ್ಮೆ ಎಳೆ ಬರುವ ಹಂತದಲ್ಲಿ ನೀರಿನ ಕೊರತೆಯಾದರೆ ಕಾಳು ಕಟ್ಟದೆ ಜೊಳ್ಳು ಹೆಚ್ಚಾಗುತ್ತದೆ."
+        }
+      }
+    },
+    {
+      "crop_id": "paddy",
+      "name_en": "Paddy (Rice)",
+      "name_kn": "ಭತ್ತ",
+      "suitable_seasons": ["kharif", "summer"],
+      "optimal_soils": ["Clay", "Alluvial"],
+      "tolerated_soils": ["Loam", "Black Soil"],
+      "unfavorable_soils": ["Sandy Loam", "Red Soil"],
+      "min_water_tier": "Abundant",
+      "optimal_water_tiers": ["Abundant"],
+      "reasons": {
+        "highly_suitable": {
+          "en": "Paddy thrives in heavy clay and alluvial soils with high water-retention capacity and Abundant water supply (canal/tank irrigation).",
+          "kn": "ಭತ್ತವು ನೀರು ಹಿಡಿದಿಟ್ಟುಕೊಳ್ಳುವ ಜೇಡಿ ಮತ್ತು ಮೆಕ್ಕಲು ಮಣ್ಣಿನಲ್ಲಿ ಧಾರಾಳ ನೀರಿನ ಲಭ್ಯತೆಯೊಂದಿಗೆ ಅತ್ಯುತ್ತಮವಾಗಿ ಬೆಳೆಯುತ್ತದೆ."
+        },
+        "moderately_suitable": {
+          "en": "Can be grown in fertile loam or black soils if continuous submergence or semi-dry saturation is guaranteed.",
+          "kn": "ಕಪ್ಪು ಅಥವಾ ಗೋಡು ಮಣ್ಣಿನಲ್ಲಿ ನಿರಂತರ ತೇವಾಂಶ ಕಾಪಾಡಿಕೊಳ್ಳಲು ಸಾಧ್ಯವಿದ್ದಲ್ಲಿ ಸಾಧಾರಣವಾಗಿ ಬೆಳೆಯಬಹುದು."
+        },
+        "unfavorable_soil": {
+          "en": "Light sandy loam and porous red soils suffer excessive percolation losses, making flood or ponded paddy water management unsustainable.",
+          "kn": "ಮರಳು ಮಿಶ್ರಿತ ಅಥವಾ ಒರಟು ಕೆಂಪು ಮಣ್ಣಿನಲ್ಲಿ ನೀರು ಬೇಗನೆ ಇಂಗಿಹೋಗುವುದರಿಂದ ಭತ್ತದ ಕೃಷಿ ಅಸಾಧ್ಯ."
+        },
+        "unfavorable_water": {
+          "en": "Paddy requires continuous ponded or saturated moisture conditions. Cultivation under Limited or Scarce water results in complete crop failure.",
+          "kn": "ಭತ್ತಕ್ಕೆ ಹೇರಳವಾದ ನೀರಿನ ಅಗತ್ಯವಿದೆ. ಮಿತ ಅಥವಾ ವಿರಳ ನೀರಿನ ಪರಿಸ್ಥಿತಿಯಲ್ಲಿ ಭತ್ತ ಬೆಳೆಯಲು ಸಾಧ್ಯವಿಲ್ಲ."
+        }
+      }
+    },
+    {
+      "crop_id": "groundnut",
+      "name_en": "Groundnut (Peanut)",
+      "name_kn": "ಕಡಲೆಕಾಯಿ",
+      "suitable_seasons": ["kharif", "rabi"],
+      "optimal_soils": ["Sandy Loam", "Red Soil"],
+      "tolerated_soils": ["Loam"],
+      "unfavorable_soils": ["Clay", "Black Soil"],
+      "min_water_tier": "Limited",
+      "optimal_water_tiers": ["Limited", "Adequate"],
+      "reasons": {
+        "highly_suitable": {
+          "en": "Groundnut requires light, friable, loose-textured Sandy Loam or Red Soil for easy gynophore (peg) penetration and pod development.",
+          "kn": "ಕಡಲೆಕಾಯಿಗೆ ಊಡು ಸುಲಭವಾಗಿ ಮಣ್ಣಿಗೆ ಇಳಿಯಲು ಹಗುರವಾದ ಕೆಂಪು ಅಥವಾ ಮರಳು ಮಿಶ್ರಿತ ಗೋಡು ಮಣ್ಣು ಅತ್ಯಂತ ಸೂಕ್ತವಾಗಿದೆ."
+        },
+        "moderately_suitable": {
+          "en": "Can be cultivated in medium loams in Rabi season with controlled supplementary irrigation.",
+          "kn": "ಹಿಂಗಾರಿನಲ್ಲಿ ನಿಯಂತ್ರಿತ ಪೂರಕ ನೀರಾವರಿಯೊಂದಿಗೆ ಮಧ್ಯಮ ಗೋಡು ಮಣ್ಣಿನಲ್ಲಿ ಸಾಧಾರಣವಾಗಿ ಬೆಳೆಯಬಹುದು."
+        },
+        "unfavorable_soil": {
+          "en": "Heavy clay and deep black soils harden upon drying, impeding peg entry and causing significant pod breakage and loss during harvesting.",
+          "kn": "ಭಾರವಾದ ಜೇಡಿ ಮತ್ತು ಕಪ್ಪು ಮಣ್ಣು ಒಣಗಿದಾಗ ಗಟ್ಟಿಯಾಗುವುದರಿಂದ ಊಡು ಇಳಿಯಲು ಕಷ್ಟವಾಗುತ್ತದೆ ಮತ್ತು ಕೀಳುವಾಗ ಕಾಯಿಗಳು ಮಣ್ಣಿನಲ್ಲೇ ಕಡಿದು ಉಳಿಯುತ್ತವೆ."
+        },
+        "unfavorable_season": {
+          "en": "Pre-monsoon summer without guaranteed irrigation leads to poor germination and pod filling.",
+          "kn": "ಬೇಸಿಗೆಯಲ್ಲಿ ಖಚಿತ ನೀರಾವರಿ ಇಲ್ಲದಿದ್ದರೆ ಮೊಳಕೆ ಮತ್ತು ಕಾಳು ತುಂಬುವಿಕೆ ವಿಫಲವಾಗುತ್ತದೆ."
+        }
+      }
+    },
+    {
+      "crop_id": "cotton",
+      "name_en": "Cotton",
+      "name_kn": "ಹತ್ತಿ",
+      "suitable_seasons": ["kharif"],
+      "optimal_soils": ["Black Soil"],
+      "tolerated_soils": ["Alluvial", "Loam"],
+      "unfavorable_soils": ["Sandy Loam", "Red Soil"],
+      "min_water_tier": "Adequate",
+      "optimal_water_tiers": ["Adequate", "Abundant"],
+      "reasons": {
+        "highly_suitable": {
+          "en": "Cotton performs best in deep Black Cotton Soil (vertisols) with high clay content that retains moisture throughout its long growing period.",
+          "kn": "ಹತ್ತಿಯು ತೇವಾಂಶವನ್ನು ದೀರ್ಘಕಾಲ ಹಿಡಿದಿಟ್ಟುಕೊಳ್ಳುವ ಆಳವಾದ ಕಪ್ಪು ಮಣ್ಣಿನಲ್ಲಿ ಮುಂಗಾರು ಹಂಗಾಮಿನಲ್ಲಿ ಅತ್ಯುತ್ತಮವಾಗಿ ಬೆಳೆಯುತ್ತದೆ."
+        },
+        "moderately_suitable": {
+          "en": "Can be grown in deep alluvial or loamy soils if adequate moisture and pest management are ensured.",
+          "kn": "ಸಾಕಷ್ಟು ತೇವಾಂಶ ಮತ್ತು ಕೀಟ ನಿರ್ವಹಣೆ ಲಭ್ಯವಿದ್ದಲ್ಲಿ ಆಳವಾದ ಮೆಕ್ಕಲು ಅಥವಾ ಗೋಡು ಮಣ್ಣಿನಲ್ಲಿ ಸಾಧಾರಣವಾಗಿ ಬೆಳೆಯಬಹುದು."
+        },
+        "unfavorable_soil": {
+          "en": "Shallow, porous red or sandy loam soils dry out too quickly to sustain cotton's 150-180 day deep-taproot development.",
+          "kn": "ಆಳವಿಲ್ಲದ ಹಗುರ ಕೆಂಪು ಅಥವಾ ಮರಳು ಮಿಶ್ರಿತ ಮಣ್ಣು ಬೇಗನೆ ಒಣಗುವುದರಿಂದ 150-180 ದಿನಗಳ ದೀರ್ಘಾವಧಿಯ ಹತ್ತಿ ಬೆಳೆಗೆ ಸೂಕ್ತವಲ್ಲ."
+        },
+        "unfavorable_season": {
+          "en": "Cotton requires a long warm growing season initiated with monsoon rains; it cannot be planted as a short-duration Rabi or Summer crop.",
+          "kn": "ಹತ್ತಿಗೆ ದೀರ್ಘಾವಧಿಯ ಬೆಚ್ಚನೆಯ ಹವಾಗುಣ ಬೇಕಾಗಿರುವುದರಿಂದ ಹಿಂಗಾರು ಅಥವಾ ಬೇಸಿಗೆ ಹಂಗಾಮಿಗೆ ಸೂಕ್ತವಲ್ಲ."
+        }
+      }
+    },
+    {
+      "crop_id": "onion",
+      "name_en": "Onion",
+      "name_kn": "ಈರುಳ್ಳಿ",
+      "suitable_seasons": ["kharif", "rabi"],
+      "optimal_soils": ["Sandy Loam", "Loam", "Red Soil"],
+      "tolerated_soils": ["Alluvial", "Black Soil"],
+      "unfavorable_soils": ["Clay"],
+      "min_water_tier": "Adequate",
+      "optimal_water_tiers": ["Adequate"],
+      "reasons": {
+        "highly_suitable": {
+          "en": "Onion bulbs develop best in friable, well-drained Sandy Loam or Red Soil with Adequate moisture. Prevents bulb rot and promotes uniform sizing.",
+          "kn": "ಈರುಳ್ಳಿ ಗಡ್ಡೆಗಳು ಸಮರ್ಪಕವಾಗಿ ಬೆಳೆಯಲು ಹಗುರವಾದ, ನೀರು ಬಸಿಯುವ ಮರಳು ಮಿಶ್ರಿತ ಗೋಡು ಅಥವಾ ಕೆಂಪು ಮಣ್ಣು ಮತ್ತು ನಿಯಮಿತ ನೀರು ಅತ್ಯುತ್ತಮ."
+        },
+        "moderately_suitable": {
+          "en": "Grows well in medium black or alluvial soils during Rabi season with well-managed furrows.",
+          "kn": "ಹಿಂಗಾರಿನಲ್ಲಿ ಬಸಿಗಾಲುವೆ ಸೌಲಭ್ಯವಿರುವ ಮಧ್ಯಮ ಕಪ್ಪು ಅಥವಾ ಮೆಕ್ಕಲು ಮಣ್ಣಿನಲ್ಲಿ ಸಾಧಾರಣವಾಗಿ ಬೆಳೆಯಬಹುದು."
+        },
+        "unfavorable_soil": {
+          "en": "Heavy, compacted clay soils restrict radial bulb expansion, causing misshapen bulbs and severe basal rot in damp conditions.",
+          "kn": "ಗಟ್ಟಿಯಾದ ಜೇಡಿ ಮಣ್ಣಿನಲ್ಲಿ ಈರುಳ್ಳಿ ಗಡ್ಡೆ ವಿಸ್ತರಿಸಲು ಸಾಧ್ಯವಾಗದೆ ಗಡ್ಡೆಗಳು ವಿಕಾರವಾಗುತ್ತವೆ ಮತ್ತು ಕೊಳೆಯುತ್ತವೆ."
+        },
+        "unfavorable_water": {
+          "en": "Onions have a shallow fibrous root system. Scarce or irregular moisture causes split bulbs and premature bolting.",
+          "kn": "ಈರುಳ್ಳಿಯ ಬೇರುಗಳು ಆಳಕ್ಕೆ ಇಳಿಯದಿರುವುದರಿಂದ ನೀರಿನ ಕೊರತೆಯಾದರೆ ಗಡ್ಡೆಗಳು ಸೀಳುತ್ತವೆ."
+        }
+      }
+    },
+    {
+      "crop_id": "wheat",
+      "name_en": "Wheat",
+      "name_kn": "ಗೋಧಿ",
+      "suitable_seasons": ["rabi"],
+      "optimal_soils": ["Loam", "Alluvial", "Black Soil"],
+      "tolerated_soils": ["Red Soil"],
+      "unfavorable_soils": ["Sandy Loam"],
+      "min_water_tier": "Adequate",
+      "optimal_water_tiers": ["Adequate", "Abundant"],
+      "reasons": {
+        "highly_suitable": {
+          "en": "Wheat requires cool vegetative weather and well-drained, fertile Loam or Alluvial/Black Soil during the Rabi (winter) season.",
+          "kn": "ಗೋಧಿಯು ಹಿಂಗಾರಿನ ತಂಪಾದ ಹವಾಗುಣದಲ್ಲಿ ಫಲವತ್ತಾದ ಗೋಡು, ಮೆಕ್ಕಲು ಅಥವಾ ಕಪ್ಪು ಮಣ್ಣಿನಲ್ಲಿ ಸಾಕಷ್ಟು ನೀರಿನೊಂದಿಗೆ ಅತ್ಯುತ್ತಮವಾಗಿ ಬೆಳೆಯುತ್ತದೆ."
+        },
+        "moderately_suitable": {
+          "en": "Can be grown in medium Red Soil with adequate crown-root and flowering stage irrigations.",
+          "kn": "ಬೇರು ಮೂಡುವ ಮತ್ತು ಹೂವಾಡುವ ಹಂತಗಳಲ್ಲಿ ಸೂಕ್ತ ನೀರಾವರಿಯೊಂದಿಗೆ ಕೆಂಪು ಮಣ್ಣಿನಲ್ಲಿ ಸಾಧಾರಣವಾಗಿ ಬೆಳೆಯಬಹುದು."
+        },
+        "unfavorable_soil": {
+          "en": "Coarse sandy loam soils have poor nutrient-holding capacity and require excessive irrigation for wheat.",
+          "kn": "ಒರಟು ಮರಳು ಮಣ್ಣಿನಲ್ಲಿ ಪೋಷಕಾಂಶಗಳು ಮತ್ತು ತೇವಾಂಶ ನಿಲ್ಲದಿರುವುದರಿಂದ ಗೋಧಿಗೆ ಸೂಕ್ತವಲ್ಲ."
+        },
+        "unfavorable_season": {
+          "en": "Wheat is strictly a temperate winter crop. It cannot tolerate hot, humid monsoon (Kharif) or summer season conditions.",
+          "kn": "ಗೋಧಿಯು ಶೀತ ಹವಾಮಾನದ ಬೆಳೆಯಾಗಿದ್ದು, ಬಿಸಿಲು ಮತ್ತು ಆರ್ದ್ರತೆಯಿರುವ ಮುಂಗಾರು ಅಥವಾ ಬೇಸಿಗೆ ಹಂಗಾಮಿನಲ್ಲಿ ಬೆಳೆಯಲು ಸಾಧ್ಯವಿಲ್ಲ."
+        }
+      }
+    },
+    {
+      "crop_id": "bengal_gram",
+      "name_en": "Bengal Gram (Chickpea)",
+      "name_kn": "ಕಡಲೆ (ಕಡಲೆಕಾಳು)",
+      "suitable_seasons": ["rabi"],
+      "optimal_soils": ["Black Soil", "Loam"],
+      "tolerated_soils": ["Alluvial", "Red Soil"],
+      "unfavorable_soils": ["Sandy Loam", "Clay"],
+      "min_water_tier": "Limited",
+      "optimal_water_tiers": ["Limited", "Adequate"],
+      "reasons": {
+        "highly_suitable": {
+          "en": "Bengal Gram is an ideal Rabi pulse crop for moisture-retentive Black Soils, thriving on residual monsoon moisture with minimal irrigation.",
+          "kn": "ಕಡಲೆಯು ಹಿಂಗಾರಿನಲ್ಲಿ ತೇವಾಂಶ ಉಳಿಸಿಕೊಳ್ಳುವ ಕಪ್ಪು ಮಣ್ಣಿಗೆ ಅತ್ಯಂತ ಸೂಕ್ತವಾದ ಕಾಳು ಬೆಳೆಯಾಗಿದ್ದು, ಕಡಿಮೆ ನೀರಿನಲ್ಲೂ ಉತ್ತಮ ಫಸಲು ನೀಡುತ್ತದೆ."
+        },
+        "moderately_suitable": {
+          "en": "Can be grown in fertile loam or alluvial soils if soil moisture is conserved post-monsoon.",
+          "kn": "ಮುಂಗಾರಿನ ನಂತರ ತೇವಾಂಶ ಉಳಿಸಿಕೊಂಡಿರುವ ಗೋಡು ಅಥವಾ ಮೆಕ್ಕಲು ಮಣ್ಣಿನಲ್ಲಿ ಸಾಧಾರಣವಾಗಿ ಬೆಳೆಯಬಹುದು."
+        },
+        "unfavorable_soil": {
+          "en": "Poorly aerated, waterlogged clay or extremely dry sandy soils lead to collar rot, wilt, and poor nodulation.",
+          "kn": "ನೀರು ನಿಲ್ಲುವ ಜೇಡಿ ಮಣ್ಣು ಅಥವಾ ಅತಿಯಾಗಿ ಒಣಗುವ ಮರಳು ಮಣ್ಣಿನಲ್ಲಿ ಬೇರು ಕೊಳೆತು ಗಿಡಗಳು ಒಣಗುತ್ತವೆ."
+        },
+        "unfavorable_season": {
+          "en": "Bengal Gram requires dry, cool weather during pod setting. Monsoon rains (Kharif) cause massive vegetative overgrowth and fungal blight.",
+          "kn": "ಕಡಲೆಗೆ ಕಾಯಿ ಕಟ್ಟುವ ಹಂತದಲ್ಲಿ ಒಣ ಮತ್ತು ತಂಪಾದ ಹವೆ ಬೇಕು. ಮಳೆಗಾಲದಲ್ಲಿ (ಮುಂಗಾರು) ಬೆಳೆದರೆ ರೋಗ ಬಾಧೆ ಹೆಚ್ಚಾಗುತ್ತದೆ."
+        }
+      }
+    },
+    {
+      "crop_id": "sugarcane",
+      "name_en": "Sugarcane",
+      "name_kn": "ಕಬ್ಬು",
+      "suitable_seasons": ["kharif", "rabi", "summer"],
+      "optimal_soils": ["Alluvial", "Loam", "Black Soil"],
+      "tolerated_soils": ["Red Soil"],
+      "unfavorable_soils": ["Sandy Loam"],
+      "min_water_tier": "Abundant",
+      "optimal_water_tiers": ["Abundant"],
+      "reasons": {
+        "highly_suitable": {
+          "en": "Sugarcane thrives in deep, fertile, moisture-retentive Alluvial or Black Soil with Abundant year-round water supply.",
+          "kn": "ಕಬ್ಬು ಆಳವಾದ, ಫಲವತ್ತಾದ ಮೆಕ್ಕಲು ಅಥವಾ ಕಪ್ಪು ಮಣ್ಣಿನಲ್ಲಿ ವರ್ಷಪೂರ್ತಿ ಧಾರಾಳ ನೀರಿನ ಲಭ್ಯತೆಯೊಂದಿಗೆ ಅತ್ಯುತ್ತಮವಾಗಿ ಬೆಳೆಯುತ್ತದೆ."
+        },
+        "moderately_suitable": {
+          "en": "Can be cultivated in deep Red Soils if heavy, continuous irrigation or drip infrastructure is guaranteed.",
+          "kn": "ನಿರಂತರ ಹನಿ ನೀರಾವರಿ ಅಥವಾ ಹೇರಳ ನೀರು ಒದಗಿಸಲು ಸಾಧ್ಯವಿದ್ದಲ್ಲಿ ಆಳವಾದ ಕೆಂಪು ಮಣ್ಣಿನಲ್ಲಿ ಸಾಧಾರಣವಾಗಿ ಬೆಳೆಯಬಹುದು."
+        },
+        "unfavorable_soil": {
+          "en": "Shallow sandy soils with low water-holding capacity cannot sustain sugarcane's heavy biomass water demand.",
+          "kn": "ಆಳವಿಲ್ಲದ ಮತ್ತು ನೀರು ಹಿಡಿದಿಟ್ಟುಕೊಳ್ಳದ ಮರಳು ಮಣ್ಣು ಕಬ್ಬಿನ ಭಾರೀ ನೀರಿನ ಅಗತ್ಯವನ್ನು ಪೂರೈಸಲು ಸಾಧ್ಯವಿಲ್ಲ."
+        },
+        "unfavorable_water": {
+          "en": "Sugarcane requires 1500-2500 mm of water across its 12-month lifecycle. Limited or Scarce water availability results in crop dry-up.",
+          "kn": "ಕಬ್ಬಿಗೆ ವರ್ಷಪೂರ್ತಿ ಅಪಾರ ನೀರಿನ ಅಗತ್ಯವಿದೆ. ಮಿತ ಅಥವಾ ವಿರಳ ನೀರಿನ ಸ್ಥಿತಿಯಲ್ಲಿ ಕಬ್ಬು ಬೆಳೆಯಲು ಸಾಧ್ಯವೇ ಇಲ್ಲ."
+        }
+      }
+    }
+  ]
+}

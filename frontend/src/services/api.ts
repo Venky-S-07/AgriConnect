@@ -134,6 +134,12 @@ async function request<T>(
   return res.json();
 }
 
+import { GeoSearchResponse, GeoReverseResponse } from "../types/geo";
+import { WeatherResponse } from "../types/weather";
+import { FarmAdvisoryResponse, CropSuitabilityResponse } from "../types/advisory";
+import { MarketPriceResponse } from "../types/market";
+import { FarmSchemesEvaluationResult, KccGuideOut } from "../types/schemes";
+
 export const api = {
   // Auth
   devLogin: (payload: {
@@ -194,10 +200,47 @@ export const api = {
       body: JSON.stringify(payload),
     }),
 
+
+
+
+
   deactivateCrop: (farmId: number, cropRecordId: number) =>
     request<CropRecord>(`/farms/${farmId}/crops/${cropRecordId}/deactivate`, {
       method: "PATCH",
     }),
+
+
+
+
+
+  // Geocoding
+  searchPlaces: (query: string) => request<GeoSearchResponse>(`/geo/search?q=${encodeURIComponent(query)}`),
+  reverseGeocode: (lat: number, lon: number) => request<GeoReverseResponse>(`/geo/reverse?lat=${lat}&lon=${lon}`),
+
+  // Weather
+  getFarmWeather: (farmId: number) => request<WeatherResponse>(`/farms/${farmId}/weather`),
+
+  // Agrometeorological Advisory & Crop Suitability
+  getFarmAdvisory: (farmId: number) => request<FarmAdvisoryResponse>(`/farms/${farmId}/advisory`),
+  getCropSuitability: (farmId: number, season?: string, month?: number) => {
+    const params = new URLSearchParams();
+    if (season) params.set("season", season);
+    if (month) params.set("month", month.toString());
+    const q = params.toString() ? `?${params.toString()}` : "";
+    return request<CropSuitabilityResponse>(`/farms/${farmId}/crop-suitability${q}`);
+  },
+
+  // Market Intelligence
+  getMarketPrices: (farmId: number, cropId?: string) => {
+    const q = cropId ? `?crop_id=${encodeURIComponent(cropId)}` : "";
+    return request<MarketPriceResponse>(`/farms/${farmId}/market-prices${q}`);
+  },
+
+  // Government Schemes & KCC Guide
+  getFarmSchemes: (farmId: number) =>
+    request<FarmSchemesEvaluationResult>(`/farms/${farmId}/schemes`),
+
+  getKccGuide: () => request<KccGuideOut>("/schemes/kcc-guide"),
 
   // Privacy
   exportData: () => request<any>("/privacy/export"),

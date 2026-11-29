@@ -1,5 +1,4 @@
 import React from 'react';
-import { StatusBadge } from '../components/StatusBadge';
 import { Droplet, CloudSun, ShieldCheck, TrendingUp, Check, Layers, ArrowRight } from 'lucide-react';
 import { FarmerProfile } from '../services/api';
 
@@ -18,15 +17,12 @@ export const Home: React.FC<HomeProps> = ({
 }) => {
   return (
     <main className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 space-y-6">
-      {/* Live Backend Connection Status Indicator */}
-      <StatusBadge translations={translations} />
-
       {/* Hero Section */}
       <section className="bg-gradient-to-br from-emerald-950 via-emerald-900 to-green-900 rounded-2xl p-6 sm:p-10 text-white shadow-xl relative overflow-hidden">
         <div className="max-w-3xl space-y-5 relative z-10">
           <div className="inline-flex items-center gap-2 bg-emerald-500/20 border border-emerald-400/30 px-3 py-1 rounded-full text-xs font-semibold text-emerald-200">
             <Layers className="w-3.5 h-3.5" />
-            <span>Milestone 2 — Farmer Onboarding & Farm Setup</span>
+            <span>{translations.home_badge_onboarding || "Farmer Onboarding & Farm Setup"}</span>
           </div>
 
           <h1 className="text-2xl sm:text-4xl font-extrabold tracking-tight leading-tight">
@@ -58,7 +54,7 @@ export const Home: React.FC<HomeProps> = ({
 
             <div className="text-xs text-emerald-200/90 flex items-center gap-2">
               <Check className="w-4 h-4 text-emerald-400" />
-              <span>Bilingual (EN / ಕನ್ನಡ) • Privacy-Preserving DPDP Consent</span>
+              <span>{translations.home_privacy_badge || "Bilingual (EN / ಕನ್ನಡ) • Privacy-Preserving DPDP Consent"}</span>
             </div>
           </div>
         </div>

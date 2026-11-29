@@ -2,6 +2,7 @@
 
 from datetime import datetime, timezone
 from sqlalchemy import (
+    BigInteger,
     Boolean,
     Column,
     Date,
@@ -47,6 +48,19 @@ class Farmer(Base):
     # Cascade relationship: Deleting farmer deletes all associated farms and crops
     farms = relationship(
         "Farm",
+        back_populates="farmer",
+        cascade="all, delete-orphan",
+        passive_deletes=True,
+    )
+    telegram_link = relationship(
+        "TelegramLink",
+        back_populates="farmer",
+        uselist=False,
+        cascade="all, delete-orphan",
+        passive_deletes=True,
+    )
+    telegram_link_tokens = relationship(
+        "TelegramLinkToken",
         back_populates="farmer",
         cascade="all, delete-orphan",
         passive_deletes=True,
@@ -112,3 +126,47 @@ class CropOnFarm(Base):
     updated_at = Column(DateTime, default=utcnow, onupdate=utcnow, nullable=False)
 
     farm = relationship("Farm", back_populates="crops")
+
+
+class TelegramLink(Base):
+    """Persistent binding between an authenticated Farmer and a private Telegram user/chat."""
+    __tablename__ = "telegram_links"
+
+    id = Column(Integer, primary_key=True, index=True, autoincrement=True)
+    farmer_id = Column(
+        Integer,
+        ForeignKey("farmers.id", ondelete="CASCADE"),
+        unique=True,
+        nullable=False,
+        index=True,
+    )
+    telegram_user_id = Column(BigInteger, unique=True, nullable=False, index=True)
+    telegram_chat_id = Column(BigInteger, nullable=False)
+    selected_farm_id = Column(
+        Integer,
+        ForeignKey("farms.id", ondelete="SET NULL"),
+        nullable=True,
+    )
+    linked_at = Column(DateTime, default=utcnow, nullable=False)
+    updated_at = Column(DateTime, default=utcnow, onupdate=utcnow, nullable=False)
+
+    farmer = relationship("Farmer", back_populates="telegram_link")
+
+
+class TelegramLinkToken(Base):
+    """Single-use, short-lived link token stored exclusively as a SHA-256 hash."""
+    __tablename__ = "telegram_link_tokens"
+
+    id = Column(Integer, primary_key=True, index=True, autoincrement=True)
+    farmer_id = Column(
+        Integer,
+        ForeignKey("farmers.id", ondelete="CASCADE"),
+        nullable=False,
+        index=True,
+    )
+    token_hash = Column(String(64), unique=True, nullable=False, index=True)
+    expires_at = Column(DateTime, nullable=False)
+    used_at = Column(DateTime, nullable=True)
+    created_at = Column(DateTime, default=utcnow, nullable=False)
+
+    farmer = relationship("Farmer", back_populates="telegram_link_tokens")

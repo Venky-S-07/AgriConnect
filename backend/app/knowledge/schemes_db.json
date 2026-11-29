@@ -1,0 +1,201 @@
+{
+  "_metadata": {
+    "schema_version": "1.1.0",
+    "last_updated": "2026-11-25",
+    "max_verification_age_days": 365,
+    "scope_note": "Curated Central and Karnataka agricultural welfare/credit reference catalog. Informational decision support only; never guarantees government approval or financial disbursement.",
+    "data_minimization_note_en": "AgriConnect never collects Aadhaar numbers, PAN, bank account numbers, or caste details. Documents listed are for your offline/official portal preparation only.",
+    "data_minimization_note_kn": "AgriConnect ಆಧಾರ್ ಸಂಖ್ಯೆ, ಪ್ಯಾನ್, ಬ್ಯಾಂಕ್ ಖಾತೆ ಸಂಖ್ಯೆ ಅಥವಾ ಜಾತಿ ವಿವರಗಳನ್ನು ಎಂದಿಗೂ ಸಂಗ್ರಹಿಸುವುದಿಲ್ಲ. ಪಟ್ಟಿ ಮಾಡಲಾದ ದಾಖಲೆಗಳು ನಿಮ್ಮ ಅಧಿಕೃತ ಅರ್ಜಿ ಸಿದ್ಧತೆಗಾಗಿ ಮಾತ್ರ.",
+    "disclaimer_en": "Informational guidance only. AgriConnect does not determine final government eligibility, approve applications, or guarantee subsidies, insurance claims, or bank credit. Always verify current rules, notifications, and deadlines on the official government portal or with local authorities.",
+    "disclaimer_kn": "ಇದು ಮಾಹಿತಿ ಮಾರ್ಗದರ್ಶನಕ್ಕಾಗಿ ಮಾತ್ರ. AgriConnect ಅಂತಿಮ ಸರ್ಕಾರಿ ಅರ್ಹತೆಯನ್ನು ನಿರ್ಧರಿಸುವುದಿಲ್ಲ, ಅರ್ಜಿಗಳನ್ನು ಅನುಮೋದಿಸುವುದಿಲ್ಲ ಅಥವಾ ಸಬ್ಸಿಡಿ, ವಿಮೆ ಅಥವಾ ಬ್ಯಾಂಕ್ ಸಾಲವನ್ನು ಖಾತರಿಪಡಿಸುವುದಿಲ್ಲ. ಯಾವಾಗಲೂ ಅಧಿಕೃತ ಸರ್ಕಾರಿ ಪೋರ್ಟಲ್ ಅಥವಾ ಸ್ಥಳೀಯ ಅಧಿಕಾರಿಗಳೊಂದಿಗೆ ಪ್ರಸ್ತುತ ನಿಯಮಗಳನ್ನು ದೃಢೀಕರಿಸಿ."
+  },
+  "schemes": [
+    {
+      "scheme_id": "pm_kisan",
+      "name_en": "Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)",
+      "name_kn": "ಪ್ರಧಾನ ಮಂತ್ರಿ ಕಿಸಾನ್ ಸಮ್ಮಾನ್ ನಿಧಿ (PM-KISAN)",
+      "scope": "central",
+      "authority_en": "Department of Agriculture & Farmers Welfare, Government of India",
+      "authority_kn": "ಕೃಷಿ ಮತ್ತು ರೈತರ ಕಲ್ಯಾಣ ಇಲಾಖೆ, ಭಾರತ ಸರ್ಕಾರ",
+      "issuing_authority": "Ministry of Agriculture & Farmers Welfare, Government of India",
+      "source_title": "PM-KISAN Operational Guidelines",
+      "source_publication_date": null,
+      "description_en": "Central income-support scheme for eligible landholding farmer families, subject to statutory higher-economic-status exclusions.",
+      "description_kn": "ಶಾಸನಬದ್ಧ ಆರ್ಥಿಕ ಹೊರಗಿಡುವಿಕೆ ಮಾನದಂಡಗಳಿಗೆ ಒಳಪಟ್ಟು, ಅರ್ಹ ಭೂಮಾಲೀಕ ರೈತ ಕುಟುಂಬಗಳಿಗೆ ಕೇಂದ್ರ ಆದಾಯ ಬೆಂಬಲ ಯೋಜನೆ.",
+      "official_url": "https://pmkisan.gov.in",
+      "source_document_url": "https://pmkisan.gov.in/Documents/RevisedPM-KISANOperationalGuidelines%28English%29.pdf",
+      "last_verified_date": "2026-11-25",
+      "verification_status": "verified",
+      "eligibility_rules": {
+        "requires_landholding": true,
+        "requires_family_exclusion_check": true,
+        "requires_land_record_verification": true
+      },
+      "required_documents": [
+        {
+          "name_en": "Land ownership records (RoR / RTC / Pahani) for official portal submission (not collected by AgriConnect)",
+          "name_kn": "ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ಗಾಗಿ ಭೂ ಮಾಲೀಕತ್ವ ದಾಖಲೆಗಳು (RoR / RTC / ಪಹಣಿ) (AgriConnect ಸಂಗ್ರಹಿಸುವುದಿಲ್ಲ)",
+          "requirement_category": "documented_mandatory"
+        },
+        {
+          "name_en": "Portal e-KYC and bank account seeding completed directly on PM-KISAN / CSC (not collected by AgriConnect)",
+          "name_kn": "PM-KISAN / CSC ನಲ್ಲಿ ನೇರವಾಗಿ ಪೂರ್ಣಗೊಳಿಸುವ e-KYC ಮತ್ತು ಬ್ಯಾಂಕ್ ಖಾತೆ ಸೀಡಿಂಗ್ (AgriConnect ಸಂಗ್ರಹಿಸುವುದಿಲ್ಲ)",
+          "requirement_category": "documented_mandatory"
+        }
+      ],
+      "verification_instructions_en": "Verify family landholding records and exclusion criteria (institutional landholders, income tax payers, government/PSE employees except MTS/Group D, pensioners >= Rs 10,000/month, constitutional/public office holders, professionals, NRIs) on pmkisan.gov.in.",
+      "verification_instructions_kn": "pmkisan.gov.in ನಲ್ಲಿ ಕುಟುಂಬದ ಭೂ ದಾಖಲೆಗಳು ಮತ್ತು ಹೊರಗಿಡುವಿಕೆ ಮಾನದಂಡಗಳನ್ನು (ಸಾಂಸ್ಥಿಕ ಭೂಮಾಲೀಕರು, ಆದಾಯ ತೆರಿಗೆ ಪಾವತಿದಾರರು, ಸರ್ಕಾರಿ ನೌಕರರು, ಪಿಂಚಣಿದಾರರು ಇತ್ಯಾದಿ) ಪರಿಶೀಲಿಸಿ.",
+      "limitations_en": "AgriConnect stores parcel area only and does not collect family landholding totals, RoR ownership records, Aadhaar, bank numbers, or exclusion status.",
+      "limitations_kn": "AgriConnect ಜಮೀನಿನ ವಿಸ್ತೀರ್ಣವನ್ನು ಮಾತ್ರ ಸಂಗ್ರಹಿಸುತ್ತದೆ; ಕುಟುಂಬದ ಒಟ್ಟು ಭೂ ದಾಖಲೆಗಳು, ಆಧಾರ್, ಬ್ಯಾಂಕ್ ವಿವರ ಅಥವಾ ಹೊರಗಿಡುವಿಕೆ ಸ್ಥಿತಿಯನ್ನು ಸಂಗ್ರಹಿಸುವುದಿಲ್ಲ."
+    },
+    {
+      "scheme_id": "pmfby",
+      "name_en": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+      "name_kn": "ಪ್ರಧಾನ ಮಂತ್ರಿ ಫಸಲ್ ಬಿಮಾ ಯೋಜನೆ (PMFBY)",
+      "scope": "central",
+      "authority_en": "Department of Agriculture & Farmers Welfare, Government of India & State Governments",
+      "authority_kn": "ಕೃಷಿ ಮತ್ತು ರೈತರ ಕಲ್ಯಾಣ ಇಲಾಖೆ, ಭಾರತ ಸರ್ಕಾರ ಮತ್ತು ರಾಜ್ಯ ಸರ್ಕಾರಗಳು",
+      "issuing_authority": "Department of Agriculture & Farmers Welfare, Government of India",
+      "source_title": "PMFBY Official Downloads & Operational Guidelines Repository (Revamped Operational Guidelines)",
+      "source_publication_date": null,
+      "description_en": "Area-approach crop insurance scheme covering notified crops in state-notified insurance units for Kharif and Rabi seasons.",
+      "description_kn": "ಖಾರೀಫ್ ಮತ್ತು ರಬಿ ಹಂಗಾಮುಗಳಲ್ಲಿ ರಾಜ್ಯ ಸರ್ಕಾರ ಅಧಿಸೂಚಿಸಿದ ಪ್ರದೇಶಗಳು ಮತ್ತು ಬೆಳೆಗಳಿಗೆ ವ್ಯಾಪ್ತಿ ನೀಡುವ ಬೆಳೆ ವಿಮಾ ಯೋಜನೆ.",
+      "official_url": "https://pmfby.gov.in",
+      "source_document_url": "https://www.pmfby.gov.in/downloads",
+      "last_verified_date": "2026-11-25",
+      "verification_status": "verified",
+      "eligibility_rules": {
+        "requires_notified_crop_and_area": true,
+        "requires_insurable_interest_proof": true
+      },
+      "required_documents": [
+        {
+          "name_en": "Land Record / Record of Rights (RoR) / LPC or valid tenant agreement (for official enrollment only)",
+          "name_kn": "ಭೂ ದಾಖಲೆ (RoR / RTC) ಅಥವಾ ಮಾನ್ಯ ಗೇಣಿ ಒಪ್ಪಂದ (ಅಧಿಕೃತ ನೋಂದಣಿಗಾಗಿ ಮಾತ್ರ)",
+          "requirement_category": "documented_mandatory"
+        },
+        {
+          "name_en": "Sowing certificate / crop cultivation details",
+          "name_kn": "ಬಿತ್ತನೆ ಪ್ರಮಾಣಪತ್ರ / ಬೆಳೆ ವಿವರಗಳು",
+          "requirement_category": "documented_mandatory"
+        },
+        {
+          "name_en": "Identity & bank passbook details submitted directly at CSC, bank, or pmfby.gov.in (not collected by AgriConnect)",
+          "name_kn": "CSC, ಬ್ಯಾಂಕ್ ಅಥವಾ pmfby.gov.in ನಲ್ಲಿ ನೇರವಾಗಿ ಸಲ್ಲಿಸುವ ಗುರುತು ಮತ್ತು ಬ್ಯಾಂಕ್ ಪಾಸ್‌ಬುಕ್ ವಿವರಗಳು (AgriConnect ಸಂಗ್ರಹಿಸುವುದಿಲ್ಲ)",
+          "requirement_category": "general_preparation"
+        }
+      ],
+      "verification_instructions_en": "Check the Notified Areas/Crops list for your exact district, taluk, gram panchayat, and current season on pmfby.gov.in (or Karnataka Samrakshane portal) before enrolling.",
+      "verification_instructions_kn": "ನೋಂದಣಿಗೆ ಮೊದಲು pmfby.gov.in (ಅಥವಾ ಕರ್ನಾಟಕ ಸಂರಕ್ಷಣೆ ಪೋರ್ಟಲ್) ನಲ್ಲಿ ನಿಮ್ಮ ಜಿಲ್ಲೆ, ತಾಲ್ಲೂಕು, ಗ್ರಾಮ ಪಂಚಾಯಿತಿ ಮತ್ತು ಪ್ರಸ್ತುತ ಹಂಗಾಮಿನ ಅಧಿಸೂಚಿತ ಬೆಳೆಗಳ ಪಟ್ಟಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "limitations_en": "AgriConnect does not hold live seasonal state notification tables or insurable-interest land/lease documents; crop presence alone does not confer eligibility.",
+      "limitations_kn": "AgriConnect ಬಳಿ ಪ್ರಸ್ತುತ ಹಂಗಾಮಿನ ರಾಜ್ಯ ಅಧಿಸೂಚಿತ ಬೆಳೆ/ಪ್ರದೇಶ ಪಟ್ಟಿ ಅಥವಾ ಭೂ/ಗೇಣಿ ದಾಖಲೆಗಳು ಲಭ್ಯವಿಲ್ಲ; ಬೆಳೆ ದಾಖಲಾತಿ ಮಾತ್ರ ಅರ್ಹತೆಯನ್ನು ಖಚಿತಪಡಿಸುವುದಿಲ್ಲ."
+    },
+    {
+      "scheme_id": "pmksy_pdmc",
+      "name_en": "Pradhan Mantri Krishi Sinchayee Yojana — Per Drop More Crop (PMKSY-PDMC)",
+      "name_kn": "ಪ್ರಧಾನ ಮಂತ್ರಿ ಕೃಷಿ ಸಿಂಚಾಯಿ ಯೋಜನೆ — ಪ್ರತಿ ಹನಿಗೆ ಹೆಚ್ಚು ಬೆಳೆ (PMKSY-PDMC)",
+      "scope": "central",
+      "authority_en": "Department of Agriculture & Farmers Welfare, Government of India",
+      "authority_kn": "ಕೃಷಿ ಮತ್ತು ರೈತರ ಕಲ್ಯಾಣ ಇಲಾಖೆ, ಭಾರತ ಸರ್ಕಾರ",
+      "issuing_authority": "Department of Agriculture & Farmers Welfare, Government of India",
+      "source_title": "PMKSY Official Portal (Current PDMC Guideline Verification Pending)",
+      "source_publication_date": null,
+      "description_en": "Central/State micro-irrigation assistance framework supporting drip and sprinkler adoption, subject to current state guidelines and verification.",
+      "description_kn": "ಪ್ರಸ್ತುತ ರಾಜ್ಯ ಮಾರ್ಗಸೂಚಿಗಳು ಮತ್ತು ಪರಿಶೀಲನೆಗೆ ಒಳಪಟ್ಟು, ಹನಿ ಮತ್ತು ತುಂತುರು ನೀರಾವರಿ ಅಳವಡಿಕೆಗೆ ನೆರವು ನೀಡುವ ಯೋಜನೆ.",
+      "official_url": "https://pmksy.gov.in",
+      "source_document_url": "https://pmksy.gov.in",
+      "last_verified_date": "2026-11-25",
+      "verification_status": "verification_required",
+      "eligibility_rules": {
+        "requires_official_verification": true
+      },
+      "required_documents": [],
+      "verification_instructions_en": "Current PMKSY-PDMC guidelines, subsidy caps, required documents, and state implementation status require direct verification on pmksy.gov.in or at your local Raitha Samparka Kendra (RSK).",
+      "verification_instructions_kn": "ಪ್ರಸ್ತುತ PMKSY-PDMC ಮಾರ್ಗಸೂಚಿಗಳು, ಅಗತ್ಯ ದಾಖಲೆಗಳು ಮತ್ತು ರಾಜ್ಯ ಅನುಷ್ಠಾನ ಸ್ಥಿತಿಯನ್ನು pmksy.gov.in ಅಥವಾ ಸ್ಥಳೀಯ ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರದಲ್ಲಿ (RSK) ನೇರವಾಗಿ ಪರಿಶೀಲಿಸಿ.",
+      "limitations_en": "Official PDMC guideline document could not be live-verified; irrigation type or water source in your farm profile is contextual only and never establishes subsidy eligibility.",
+      "limitations_kn": "ಅಧಿಕೃತ PDMC ಮಾರ್ಗಸೂಚಿ ದಾಖಲೆಯನ್ನು ನೇರವಾಗಿ ಪರಿಶೀಲಿಸಲು ಸಾಧ್ಯವಾಗದ ಕಾರಣ, ತೋಟದ ನೀರಾವರಿ ಪ್ರಕಾರ ಅಥವಾ ನೀರಿನ ಮೂಲವು ಸಂದರ್ಭೋಚಿತ ಮಾಹಿತಿ ಮಾತ್ರ; ಇದು ಸಬ್ಸಿಡಿ ಅರ್ಹತೆಯನ್ನು ನಿರ್ಧರಿಸುವುದಿಲ್ಲ."
+    },
+    {
+      "scheme_id": "kcc",
+      "name_en": "Kisan Credit Card (KCC)",
+      "name_kn": "ಕಿಸಾನ್ ಕ್ರೆಡಿಟ್ ಕಾರ್ಡ್ (KCC)",
+      "scope": "central",
+      "authority_en": "Reserve Bank of India (RBI), NABARD & Participating Banks",
+      "authority_kn": "ಭಾರತೀಯ ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ (RBI), ನಬಾರ್ಡ್ ಮತ್ತು ಭಾಗವಹಿಸುವ ಬ್ಯಾಂಕುಗಳು",
+      "issuing_authority": "Reserve Bank of India (RBI)",
+      "source_title": "Reserve Bank of India [Commercial Banks - Kisan Credit Card (KCC) Scheme] Directions, 2026",
+      "source_publication_date": "2026-06-19",
+      "description_en": "Revolving agricultural credit facility for owner cultivators, tenant farmers, sharecroppers, SHGs/JLGs, and allied sector farmers through participating banks.",
+      "description_kn": "ಭೂಮಾಲೀಕ ರೈತರು, ಗೇಣಿದಾರರು, ಪಾಲುದಾರರು ಮತ್ತು ಸ್ವಸಹಾಯ ಗುಂಪುಗಳಿಗೆ ಬ್ಯಾಂಕುಗಳ ಮೂಲಕ ಕೃಷಿ ಸಾಲ ಸೌಲಭ್ಯ.",
+      "official_url": "https://www.myscheme.gov.in",
+      "source_document_url": "https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13522",
+      "last_verified_date": "2026-11-25",
+      "verification_status": "verified",
+      "eligibility_rules": {
+        "requires_bank_kyc_and_cultivation_proof": true
+      },
+      "required_documents": [
+        {
+          "name_en": "Standardized KCC application form (submitted at participating bank)",
+          "name_kn": "ಪ್ರಮಾಣಿತ KCC ಅರ್ಜಿ ನಮೂನೆ (ಭಾಗವಹಿಸುವ ಬ್ಯಾಂಕ್‌ನಲ್ಲಿ ಸಲ್ಲಿಸುವುದು)",
+          "requirement_category": "documented_mandatory"
+        },
+        {
+          "name_en": "Proof of landholding or cultivation/tenancy (RoR / RTC / Pahani or lease agreement)",
+          "name_kn": "ಭೂ ಹಿಡುವಳಿ ಅಥವಾ ಸಾಗುವಳಿ/ಗೇಣಿ ಪುರಾವೆ (RoR / RTC / ಪಹಣಿ ಅಥವಾ ಗೇಣಿ ಒಪ್ಪಂದ)",
+          "requirement_category": "documented_mandatory"
+        },
+        {
+          "name_en": "Cropping pattern details (crops grown and acreage)",
+          "name_kn": "ಬೆಳೆ ಮಾದರಿ ವಿವರಗಳು (ಬೆಳೆಗಳು ಮತ್ತು ವಿಸ್ತೀರ್ಣ)",
+          "requirement_category": "documented_mandatory"
+        },
+        {
+          "name_en": "Bank KYC identity & address proof (verified directly by lending bank; never collected by AgriConnect)",
+          "name_kn": "ಬ್ಯಾಂಕ್ KYC ಗುರುತು ಮತ್ತು ವಿಳಾಸ ಪುರಾವೆ (ಬ್ಯಾಂಕ್‌ನಿಂದ ನೇರ ಪರಿಶೀಲನೆ; AgriConnect ಸಂಗ್ರಹಿಸುವುದಿಲ್ಲ)",
+          "requirement_category": "bank_variable"
+        },
+        {
+          "name_en": "Collateral / security documents if applicable above bank collateral-free norms (varies by bank)",
+          "name_kn": "ಬ್ಯಾಂಕ್‌ನ ಭದ್ರತಾ ಮಿತಿಯನ್ನು ಮೀರಿದರೆ ಅಗತ್ಯವಿರುವ ಭದ್ರತಾ ದಾಖಲೆಗಳು (ಬ್ಯಾಂಕ್‌ಗೆ ಅನುಗುಣವಾಗಿ ಬದಲಾಗುತ್ತದೆ)",
+          "requirement_category": "bank_variable"
+        },
+        {
+          "name_en": "Passport-size photographs for offline bank application",
+          "name_kn": "ಆಫ್‌ಲೈನ್ ಬ್ಯಾಂಕ್ ಅರ್ಜಿಗಾಗಿ ಪಾಸ್‌ಪೋರ್ಟ್ ಅಳತೆಯ ಭಾವಚಿತ್ರಗಳು",
+          "requirement_category": "general_preparation"
+        }
+      ],
+      "verification_instructions_en": "Contact a participating commercial bank, RRB, or cooperative bank with your documents. Bank-specific KYC, collateral norms, credit limits, and interest terms differ and are decided solely by the lending bank.",
+      "verification_instructions_kn": "ನಿಮ್ಮ ದಾಖಲೆಗಳೊಂದಿಗೆ ಭಾಗವಹಿಸುವ ವಾಣಿಜ್ಯ, ಗ್ರಾಮೀಣ ಅಥವಾ ಸಹಕಾರಿ ಬ್ಯಾಂಕ್ ಅನ್ನು ಸಂಪರ್ಕಿಸಿ. ಬ್ಯಾಂಕ್‌ನ ನಿಯಮಗಳು, ಸಾಲದ ಮಿತಿ ಮತ್ತು ಬಡ್ಡಿ ದರಗಳನ್ನು ಬ್ಯಾಂಕ್ ಮಾತ್ರ ನಿರ್ಧರಿಸುತ್ತದೆ.",
+      "limitations_en": "AgriConnect provides a document checklist only and never predicts loan approval, credit limits, interest rates, or sanction amounts. The 2026 RBI KCC Directions apply to loans sanctioned from 2027-01-01; loans sanctioned earlier continue under existing directions until maturity or next renewal.",
+      "limitations_kn": "AgriConnect ದಾಖಲೆಗಳ ಪರಿಶೀಲನಾ ಪಟ್ಟಿಯನ್ನು ಮಾತ್ರ ನೀಡುತ್ತದೆ; ಸಾಲದ ಅನುಮೋದನೆ, ಮಿತಿ ಅಥವಾ ಬಡ್ಡಿ ದರವನ್ನು ಊಹಿಸುವುದಿಲ್ಲ. 2026ರ RBI KCC ನಿರ್ದೇಶನಗಳು 2027-01-01 ರಿಂದ ಮಂಜೂರಾದ ಸಾಲಗಳಿಗೆ ಅನ್ವಯಿಸುತ್ತವೆ; ಹಿಂದಿನ ಸಾಲಗಳು ಅವಧಿ ಮುಗಿಯುವವರೆಗೆ ಅಥವಾ ಮುಂದಿನ ನವೀಕರಣದವರೆಗೆ ಅಸ್ತಿತ್ವದಲ್ಲಿರುವ ನಿರ್ದೇಶನಗಳ ಅಡಿಯಲ್ಲಿಯೇ ಮುಂದುವರಿಯುತ್ತವೆ."
+    },
+    {
+      "scheme_id": "karnataka_krishi_bhagya",
+      "name_en": "Karnataka Krishi Bhagya Scheme",
+      "name_kn": "ಕರ್ನಾಟಕ ಕೃಷಿ ಭಾಗ್ಯ ಯೋಜನೆ",
+      "scope": "state",
+      "authority_en": "Department of Agriculture, Government of Karnataka",
+      "authority_kn": "ಕೃಷಿ ಇಲಾಖೆ, ಕರ್ನಾಟಕ ಸರ್ಕಾರ",
+      "issuing_authority": "Department of Agriculture, Government of Karnataka",
+      "source_title": "Raita Mitra & FRUITS Karnataka Portal (Current Circular Verification Pending)",
+      "source_publication_date": null,
+      "description_en": "Karnataka dryland rainwater-harvesting and farm infrastructure assistance scheme; requires FRUITS ID and verification of active taluk-level departmental notifications.",
+      "description_kn": "ಕರ್ನಾಟಕ ಒಣಭೂಮಿ ಮಳೆನೀರು ಕೊಯ್ಲು ಮತ್ತು ಕೃಷಿ ಮೂಲಸೌಕರ್ಯ ನೆರವು ಯೋಜನೆ; FRUITS ID ಮತ್ತು ಪ್ರಸ್ತುತ ತಾಲ್ಲೂಕು ಮಟ್ಟದ ಅಧಿಸೂಚನೆ ಪರಿಶೀಲನೆ ಅಗತ್ಯವಿದೆ.",
+      "official_url": "https://raitamitra.karnataka.gov.in",
+      "source_document_url": "https://fruits.karnataka.gov.in",
+      "last_verified_date": "2026-11-25",
+      "verification_status": "verification_required",
+      "eligibility_rules": {
+        "requires_official_verification": true,
+        "requires_fruits_id": true
+      },
+      "required_documents": [],
+      "verification_instructions_en": "Verify active taluk availability, current subsidy norms, required documents, and FRUITS ID registration on raitamitra.karnataka.gov.in, fruits.karnataka.gov.in, or at your local Raitha Samparka Kendra (RSK).",
+      "verification_instructions_kn": "raitamitra.karnataka.gov.in, fruits.karnataka.gov.in ಅಥವಾ ನಿಮ್ಮ ಸ್ಥಳೀಯ ರೈತ ಸಂಪರ್ಕ ಕೇಂದ್ರದಲ್ಲಿ (RSK) ಪ್ರಸ್ತುತ ತಾಲ್ಲೂಕು ಲಭ್ಯತೆ, ಅಗತ್ಯ ದಾಖಲೆಗಳು ಮತ್ತು FRUITS ID ನೋಂದಣಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
+      "limitations_en": "Current taluk-wise budget allocation, official active circular, and confirmed document list could not be live-verified; rainfed farm status is contextual only and never confirms eligibility.",
+      "limitations_kn": "ಪ್ರಸ್ತುತ ತಾಲ್ಲೂಕು ಮಟ್ಟದ ಹಂಚಿಕೆ, ಅಧಿಕೃತ ಸುತ್ತೋಲೆ ಮತ್ತು ದಾಖಲೆ ಪಟ್ಟಿ ನೇರವಾಗಿ ಪರಿಶೀಲಿಸಲಾಗಿಲ್ಲ; ಮಳೆಯಾಶ್ರಿತ ತೋಟದ ಸ್ಥಿತಿಯು ಸಂದರ್ಭೋಚಿತ ಮಾಹಿತಿ ಮಾತ್ರ."
+    }
+  ]
+}

@@ -184,3 +184,45 @@ def test_deactivate_crop_and_register_subsequent_cycle(
     # Both crops exist in history
     crops = list_crops(farm.id, farmer, db_session)
     assert len(crops) == 2
+
+
+def test_update_crop_rejects_sowing_date_older_than_730_days(
+    db_session: Session, farm_fixture
+):
+    """Verify PUT crop update enforces the same 730-day past sowing_date bound as POST."""
+    farm, farmer = farm_fixture
+    db_session.query(CropOnFarm).filter(CropOnFarm.farm_id == farm.id).delete()
+    db_session.commit()
+
+    today = date.today()
+    created = register_crop(
+        farm.id,
+        CropCreate(
+            crop_id="tomato",
+            sowing_date=today - timedelta(days=20),
+            current_stage="VEGETATIVE",
+        ),
+        farmer,
+        db_session,
+    )
+
+    with pytest.raises(HTTPException) as exc:
+        update_crop(
+            farm.id,
+            created.crop_record_id,
+            CropUpdate(sowing_date=today - timedelta(days=731)),
+            farmer,
+            db_session,
+        )
+    assert exc.value.status_code == 422
+    assert "730 days" in exc.value.detail
+
+    # Boundary: exactly 730 days in the past remains valid
+    updated = update_crop(
+        farm.id,
+        created.crop_record_id,
+        CropUpdate(sowing_date=today - timedelta(days=730)),
+        farmer,
+        db_session,
+    )
+    assert updated.sowing_date == today - timedelta(days=730)

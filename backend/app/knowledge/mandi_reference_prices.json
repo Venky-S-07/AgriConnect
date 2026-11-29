@@ -1,0 +1,329 @@
+{
+  "_metadata": {
+    "description": "Static seasonal price reference benchmarks for AgriConnect catalog crops. Used for current price vs seasonal benchmark comparison only. NOT real-time prices and NOT empirical historical medians.",
+    "unit": "INR per quintal (100 kg)",
+    "region": "Karnataka (primary reference). Ranges may vary by district.",
+    "review_due": "2027-06",
+    "disclaimer": "These are indicative seasonal reference benchmarks compiled from published government MSP circulars, statutory FRP notifications, and state agricultural marketing board price bulletins. They do not constitute guaranteed price floors across all mandis or personal sales advice. Transport costs, storage rentals, and future price fluctuations are NOT evaluated. Verify with your local APMC before selling."
+  },
+  "tomato": {
+    "agmarknet_commodity": "Tomato",
+    "seasons": {
+      "Kharif": {
+        "months": [6, 7, 8, 9, 10],
+        "benchmark_low_inr": 400,
+        "benchmark_high_inr": 1200,
+        "benchmark_type": "STATE_PRICE_BULLETIN",
+        "benchmark_year": "2022-23",
+        "source": "Karnataka State Agricultural Marketing Board Price Bulletin 2022-23",
+        "note": "High seasonal price variability; market gluts common during peak August-September harvesting."
+      },
+      "Rabi": {
+        "months": [11, 12, 1, 2],
+        "benchmark_low_inr": 800,
+        "benchmark_high_inr": 2500,
+        "benchmark_type": "STATE_PRICE_BULLETIN",
+        "benchmark_year": "2022-23",
+        "source": "Karnataka State Agricultural Marketing Board Price Bulletin 2022-23",
+        "note": "Prices typically trend higher during winter flush compared to peak monsoon."
+      },
+      "Summer": {
+        "months": [3, 4, 5],
+        "benchmark_low_inr": 600,
+        "benchmark_high_inr": 2000,
+        "benchmark_type": "STATE_PRICE_BULLETIN",
+        "benchmark_year": "2022-23",
+        "source": "Karnataka State Agricultural Marketing Board Price Bulletin 2022-23",
+        "note": "Heat stress constrains arrivals; prices fluctuate depending on regional irrigation availability."
+      }
+    }
+  },
+  "ragi": {
+    "agmarknet_commodity": "Ragi",
+    "seasons": {
+      "Kharif": {
+        "months": [6, 7, 8, 9, 10],
+        "benchmark_low_inr": 2000,
+        "benchmark_high_inr": 3846,
+        "benchmark_type": "GOVERNMENT_MSP",
+        "benchmark_year": "2023-24",
+        "source": "Government of India MSP Notification 2023-24; ICAR-IIMR Production Economics Report",
+        "note": "GoI MSP 2023-24: Rs 3846/q. Open market trade typically spans between benchmark lower bound and MSP."
+      },
+      "Rabi": {
+        "months": [11, 12, 1, 2],
+        "benchmark_low_inr": 2200,
+        "benchmark_high_inr": 3846,
+        "benchmark_type": "GOVERNMENT_MSP",
+        "benchmark_year": "2023-24",
+        "source": "Government of India MSP Notification 2023-24; ICAR-IIMR Report",
+        "note": "Post-harvest supply stabilization; MSP serves as official procurement benchmark."
+      },
+      "Summer": {
+        "months": [3, 4, 5],
+        "benchmark_low_inr": 2500,
+        "benchmark_high_inr": 4000,
+        "benchmark_type": "STATE_PRICE_BULLETIN",
+        "benchmark_year": "2023-24",
+        "source": "ICAR-IIMR Finger Millet Production Report; KSAMB Market Averages",
+        "note": "Pre-monsoon stock drawdown; market quotes may rise above MSP floor."
+      }
+    }
+  },
+  "maize": {
+    "agmarknet_commodity": "Maize",
+    "seasons": {
+      "Kharif": {
+        "months": [6, 7, 8, 9, 10],
+        "benchmark_low_inr": 1500,
+        "benchmark_high_inr": 2090,
+        "benchmark_type": "GOVERNMENT_MSP",
+        "benchmark_year": "2023-24",
+        "source": "Government of India MSP Notification 2023-24; ICAR-IIMR Maize Knowledge System",
+        "note": "GoI MSP 2023-24: Rs 2090/q."
+      },
+      "Rabi": {
+        "months": [11, 12, 1, 2],
+        "benchmark_low_inr": 1800,
+        "benchmark_high_inr": 2400,
+        "benchmark_type": "STATE_PRICE_BULLETIN",
+        "benchmark_year": "2022-23",
+        "source": "ICAR-IIMR Maize Knowledge System; Agmarknet Karnataka",
+        "note": "Industrial poultry and feed demand often supports quotes above Kharif levels."
+      },
+      "Summer": {
+        "months": [3, 4, 5],
+        "benchmark_low_inr": 1600,
+        "benchmark_high_inr": 2300,
+        "benchmark_type": "STATE_PRICE_BULLETIN",
+        "benchmark_year": "2022-23",
+        "source": "ICAR-IIMR Maize Knowledge System; Agmarknet Karnataka",
+        "note": "Feed industry procurement benchmark."
+      }
+    }
+  },
+  "paddy": {
+    "agmarknet_commodity": "Paddy",
+    "seasons": {
+      "Kharif": {
+        "months": [6, 7, 8, 9, 10],
+        "benchmark_low_inr": 2000,
+        "benchmark_high_inr": 2183,
+        "benchmark_type": "GOVERNMENT_MSP",
+        "benchmark_year": "2023-24",
+        "source": "Government of India MSP Circular 2023-24",
+        "note": "MSP 2023-24: Rs 2183/q (Common grade). Official procurement price floor."
+      },
+      "Rabi": {
+        "months": [11, 12, 1, 2],
+        "benchmark_low_inr": 2100,
+        "benchmark_high_inr": 2600,
+        "benchmark_type": "STATE_PRICE_BULLETIN",
+        "benchmark_year": "2023-24",
+        "source": "Government of India MSP Circular 2023-24; Agmarknet Karnataka",
+        "note": "Commercial and fine-grain varieties trade at varying premiums over Common MSP."
+      },
+      "Summer": {
+        "months": [3, 4, 5],
+        "benchmark_low_inr": 2000,
+        "benchmark_high_inr": 2400,
+        "benchmark_type": "STATE_PRICE_BULLETIN",
+        "benchmark_year": "2023-24",
+        "source": "Government of India MSP Circular 2023-24",
+        "note": "Post-harvest canal belt trading range."
+      }
+    }
+  },
+  "groundnut": {
+    "agmarknet_commodity": "Groundnut",
+    "seasons": {
+      "Kharif": {
+        "months": [6, 7, 8, 9, 10],
+        "benchmark_low_inr": 4500,
+        "benchmark_high_inr": 6377,
+        "benchmark_type": "GOVERNMENT_MSP",
+        "benchmark_year": "2023-24",
+        "source": "Government of India MSP Notification 2023-24; ICAR-DGR",
+        "note": "MSP 2023-24: Rs 6377/q for pods in shell."
+      },
+      "Rabi": {
+        "months": [11, 12, 1, 2],
+        "benchmark_low_inr": 5000,
+        "benchmark_high_inr": 7000,
+        "benchmark_type": "STATE_PRICE_BULLETIN",
+        "benchmark_year": "2022-23",
+        "source": "ICAR-DGR Groundnut Production Technology; Agmarknet Karnataka",
+        "note": "Winter oil mill demand benchmark."
+      },
+      "Summer": {
+        "months": [3, 4, 5],
+        "benchmark_low_inr": 4800,
+        "benchmark_high_inr": 6800,
+        "benchmark_type": "STATE_PRICE_BULLETIN",
+        "benchmark_year": "2022-23",
+        "source": "ICAR-DGR Groundnut Production Technology",
+        "note": "Summer irrigated pod benchmark range."
+      }
+    }
+  },
+  "cotton": {
+    "agmarknet_commodity": "Cotton",
+    "seasons": {
+      "Kharif": {
+        "months": [6, 7, 8, 9, 10, 11],
+        "benchmark_low_inr": 6000,
+        "benchmark_high_inr": 7020,
+        "benchmark_type": "GOVERNMENT_MSP",
+        "benchmark_year": "2023-24",
+        "source": "Cotton Corporation of India (CCI) MSP Circular 2023-24",
+        "note": "GoI MSP 2023-24: Rs 6620/q (Medium Staple), Rs 7020/q (Long Staple kapas)."
+      },
+      "Rabi": {
+        "months": [12, 1, 2],
+        "benchmark_low_inr": 6500,
+        "benchmark_high_inr": 9500,
+        "benchmark_type": "STATE_PRICE_BULLETIN",
+        "benchmark_year": "2023-24",
+        "source": "CCI MSP Circular 2023-24; KSAMB Market Bulletins",
+        "note": "Commercial kapas quality benchmark."
+      },
+      "Summer": {
+        "benchmark_low_inr": null,
+        "benchmark_high_inr": null,
+        "benchmark_type": null,
+        "benchmark_year": null,
+        "months": [3, 4, 5],
+        "source": null,
+        "note": "Cotton is not a summer crop in Karnataka; no reference benchmark."
+      }
+    }
+  },
+  "onion": {
+    "agmarknet_commodity": "Onion",
+    "seasons": {
+      "Kharif": {
+        "months": [6, 7, 8, 9, 10],
+        "benchmark_low_inr": 500,
+        "benchmark_high_inr": 2000,
+        "benchmark_type": "STATE_PRICE_BULLETIN",
+        "benchmark_year": "2022-23",
+        "source": "National Horticultural Research and Development Foundation (NHRDF) Market Bulletin 2022-23",
+        "note": "No Central MSP for onion. Kharif crop has limited storage life (high moisture)."
+      },
+      "Rabi": {
+        "months": [11, 12, 1, 2, 3],
+        "benchmark_low_inr": 800,
+        "benchmark_high_inr": 3000,
+        "benchmark_type": "STATE_PRICE_BULLETIN",
+        "benchmark_year": "2022-23",
+        "source": "NHRDF Onion Market Report 2022-23",
+        "note": "Primary commercial crop suitable for ventilated storage."
+      },
+      "Summer": {
+        "months": [3, 4, 5],
+        "benchmark_low_inr": 1000,
+        "benchmark_high_inr": 4000,
+        "benchmark_type": "STATE_PRICE_BULLETIN",
+        "benchmark_year": "2022-23",
+        "source": "NHRDF Onion Market Report 2022-23",
+        "note": "Pre-monsoon storage drawdown trading range."
+      }
+    }
+  },
+  "wheat": {
+    "agmarknet_commodity": "Wheat",
+    "seasons": {
+      "Kharif": {
+        "benchmark_low_inr": null,
+        "benchmark_high_inr": null,
+        "benchmark_type": null,
+        "benchmark_year": null,
+        "months": [6, 7, 8, 9, 10],
+        "source": null,
+        "note": "Wheat is a Rabi crop in Karnataka; no Kharif reference benchmark."
+      },
+      "Rabi": {
+        "months": [11, 12, 1, 2, 3],
+        "benchmark_low_inr": 2015,
+        "benchmark_high_inr": 2275,
+        "benchmark_type": "GOVERNMENT_MSP",
+        "benchmark_year": "2023-24",
+        "source": "Government of India MSP Notification 2023-24",
+        "note": "GoI MSP 2023-24: Rs 2275/q. Official procurement price floor."
+      },
+      "Summer": {
+        "months": [3, 4, 5],
+        "benchmark_low_inr": 2200,
+        "benchmark_high_inr": 2800,
+        "benchmark_type": "STATE_PRICE_BULLETIN",
+        "benchmark_year": "2023-24",
+        "source": "Government of India MSP Circular 2023-24; Agmarknet",
+        "note": "Post-harvest stock trading range."
+      }
+    }
+  },
+  "bengal_gram": {
+    "agmarknet_commodity": "Gram",
+    "seasons": {
+      "Kharif": {
+        "benchmark_low_inr": null,
+        "benchmark_high_inr": null,
+        "benchmark_type": null,
+        "benchmark_year": null,
+        "months": [6, 7, 8, 9, 10],
+        "source": null,
+        "note": "Bengal gram (chickpea) is a Rabi crop in Karnataka; no Kharif reference benchmark."
+      },
+      "Rabi": {
+        "months": [11, 12, 1, 2, 3],
+        "benchmark_low_inr": 4500,
+        "benchmark_high_inr": 5440,
+        "benchmark_type": "GOVERNMENT_MSP",
+        "benchmark_year": "2023-24",
+        "source": "Government of India MSP Notification 2023-24",
+        "note": "GoI MSP 2023-24: Rs 5440/q. Official procurement benchmark."
+      },
+      "Summer": {
+        "months": [3, 4, 5],
+        "benchmark_low_inr": 4800,
+        "benchmark_high_inr": 6500,
+        "benchmark_type": "STATE_PRICE_BULLETIN",
+        "benchmark_year": "2023-24",
+        "source": "Government of India MSP Circular 2023-24; Agmarknet Karnataka",
+        "note": "Post-harvest pulse trading range."
+      }
+    }
+  },
+  "sugarcane": {
+    "agmarknet_commodity": "Sugarcane",
+    "seasons": {
+      "Kharif": {
+        "months": [6, 7, 8, 9, 10],
+        "benchmark_low_inr": 290,
+        "benchmark_high_inr": 315,
+        "benchmark_type": "GOVERNMENT_FRP",
+        "benchmark_year": "2023-24",
+        "source": "Government of India Fair and Remunerative Price (FRP) Circular 2023-24",
+        "note": "Central FRP 2023-24: Rs 315/q at 10.25% sugar recovery rate. Sugarcane is supplied to mills under statutory FRP/SAP, not freely auctioned in open APMC yard."
+      },
+      "Rabi": {
+        "months": [11, 12, 1, 2],
+        "benchmark_low_inr": 290,
+        "benchmark_high_inr": 315,
+        "benchmark_type": "GOVERNMENT_FRP",
+        "benchmark_year": "2023-24",
+        "source": "Government of India FRP Circular 2023-24",
+        "note": "Statutory crushing season mill delivery benchmark."
+      },
+      "Summer": {
+        "months": [3, 4, 5],
+        "benchmark_low_inr": 290,
+        "benchmark_high_inr": 315,
+        "benchmark_type": "GOVERNMENT_FRP",
+        "benchmark_year": "2023-24",
+        "source": "Government of India FRP Circular 2023-24",
+        "note": "Ratoon crop harvest governed by mill delivery FRP."
+      }
+    }
+  }
+}

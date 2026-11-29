@@ -284,6 +284,21 @@ def delete_farm(
 
 # --- Crop Management Routes ---
 
+def _validate_sowing_date(sowing_date: date) -> None:
+    """Validate that sowing_date is not in the future and within 730 days in the past."""
+    today = date.today()
+    if sowing_date > today:
+        raise HTTPException(
+            status_code=status.HTTP_422_UNPROCESSABLE_ENTITY,
+            detail="Sowing date cannot be in the future.",
+        )
+    if sowing_date < (today - timedelta(days=730)):
+        raise HTTPException(
+            status_code=status.HTTP_422_UNPROCESSABLE_ENTITY,
+            detail="Sowing date cannot exceed 730 days in the past.",
+        )
+
+
 @router.post(
     "/farms/{farm_id}/crops",
     response_model=CropOut,
@@ -335,17 +350,7 @@ def register_crop(
         )
 
     # 4. Sowing date validation (cannot be in the future, horizon within 730 days)
-    today = date.today()
-    if crop_in.sowing_date > today:
-        raise HTTPException(
-            status_code=status.HTTP_422_UNPROCESSABLE_ENTITY,
-            detail="Sowing date cannot be in the future.",
-        )
-    if crop_in.sowing_date < (today - timedelta(days=730)):
-        raise HTTPException(
-            status_code=status.HTTP_422_UNPROCESSABLE_ENTITY,
-            detail="Sowing date cannot exceed 730 days in the past.",
-        )
+    _validate_sowing_date(crop_in.sowing_date)
 
     crop = CropOnFarm(
         farm_id=farm.id,
@@ -449,12 +454,7 @@ def update_crop(
         crop.current_stage = crop_in.current_stage
 
     if crop_in.sowing_date:
-        today = date.today()
-        if crop_in.sowing_date > today:
-            raise HTTPException(
-                status_code=status.HTTP_422_UNPROCESSABLE_ENTITY,
-                detail="Sowing date cannot be in the future.",
-            )
+        _validate_sowing_date(crop_in.sowing_date)
         crop.sowing_date = crop_in.sowing_date
 
     db.commit()
